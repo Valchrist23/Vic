@@ -16,9 +16,9 @@ snes/st011.data.rom|https://raw.githubusercontent.com/Abdess/retroarch_system/li
 snes/st011.program.rom|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/st011.program.rom
 snes/st018.data.rom|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/st018.data.rom
 snes/st018.program.rom|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/st018.program.rom
-gb/dmg_boot.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Gameboy/dmg_boot.bin
+gb/dmg_boot.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Nintendo/Game%20Boy/dmg_boot.bin
 gb/gb_bios.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Gameboy/gb_bios.bin
-gbc/cgb_boot.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Gameboy%20Color/cgb_boot.bin
+gbc/cgb_boot.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Nintendo/Game%20Boy%20Color/cgb_boot.bin
 gbc/gbc_bios.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Gameboy%20Color/gbc_bios.bin
 gba/gba_bios.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Game%20Boy%20Advance/gba_bios.bin
 gamecube/gc-dvd-20010608.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20GameCube/gc-dvd-20010608.bin
