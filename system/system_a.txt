@@ -1,4 +1,7 @@
-nes/NstDatabase.xml|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Nintendo%20Entertainment%20System/NstDatabase.xml
+nes/NstDatabase.xml|https://raw.githubusercontent.com/Abdess/retrobios/refs/heads/main/bios/Nintendo/NES/NstDatabase.xml
+nes/disksys.rom|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Nintendo/Famicom%20Disk%20System/.variants/disksys.rom.d7f356ac
+snes/BS-X.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Nintendo/SNES/BS-X.bin
+snes/STBIOS.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Nintendo/SuFami%20Turbo/STBIOS.bin
 snes/cx4.data.rom|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/cx4.data.rom
 snes/dsp1.data.rom|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/dsp1.data.rom
 snes/dsp1.program.rom|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Super%20Nintendo%20Entertainment%20System/dsp1.program.rom
@@ -20,7 +23,7 @@ gb/dmg_boot.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Nin
 gb/gb_bios.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Gameboy/gb_bios.bin
 gbc/cgb_boot.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Nintendo/Game%20Boy%20Color/cgb_boot.bin
 gbc/gbc_bios.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Gameboy%20Color/gbc_bios.bin
-gba/gba_bios.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20Game%20Boy%20Advance/gba_bios.bin
+gba/gba_bios.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Nintendo/Game%20Boy%20Advance/GBA_bios.rom
 gamecube/gc-dvd-20010608.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20GameCube/gc-dvd-20010608.bin
 gamecube/gc-dvd-20010831.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20GameCube/gc-dvd-20010831.bin
 gamecube/gc-dvd-20020402.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20GameCube/gc-dvd-20020402.bin
