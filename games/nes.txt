@@ -47,6 +47,7 @@ Choujikuu Yousai-Macross(J)|https://archive.org/download/famicomnes-games/Chouji
 Metal Gear|https://archive.org/download/action-52-usa-rev-a-unl_202306/Metal%20Gear%20%28USA%29.zip/Metal%20Gear%20%28USA%29.nes
 Snake's Revenge|https://archive.org/download/star-wars-the-empire-strikes-back-usa/Snake%27s%20Revenge%20%28USA%29.zip/Snake%27s%20Revenge%20%28USA%29.nes
 Metal Mech - Man & Machine|https://archive.org/download/star-wars-the-empire-strikes-back-usa/Metal%20Mech%20-%20Man%20%26%20Machine%20%28USA%29.zip/Metal%20Mech%20-%20Man%20%26%20Machine%20%28USA%29.nes
+Metalstorm|https://archive.org/download/metal-storm-jp-us-1991-action-platform-nes/Metal%20Storm%20%28US%29%20%281991%29%20%28Action%20Platform%29%20%28NES%29.zip
 MISSIMPO|https://archive.org/download/famicomnes-games/MISSIMPO.zip/MISSIMPO.NES
 MONSTERP|https://archive.org/download/famicomnes-games/MONSTERP.zip
 NARC (U)|https://archive.org/download/famicomnes-games/NARC%28U%29.zip/NARC%20%28U%29.nes
