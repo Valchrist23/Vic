@@ -123,17 +123,17 @@ fbneo/spectrum.zip|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/
 fbneo/spec128.zip|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Arcade/Arcade/spec128.zip
 fbneo/channelf.zip|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Arcade/Arcade/channelf.zip
 
-nec-98/font.bmp|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/font.bmp
-nec-98/font.rom|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/font.rom
-nec-98/bios.rom|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/bios.rom
-nec-98/itf.rom|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/itf.rom
-nec-98/sound.rom|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/sound.rom
-nec-98/2608_bd.wav|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/2608_bd.wav
-nec-98/2608_sd.wav|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/2608_sd.wav
-nec-98/2608_top.wav|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/2608_top.wav
-nec-98/2608_hh.wav|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/2608_hh.wav
-nec-98/2608_tom.wav|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/2608_tom.wav
-nec-98/2608_rim.wav|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/2608_rim.wav
+pc98/font.bmp|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/font.bmp
+pc98/font.rom|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/font.rom
+pc98/bios.rom|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/bios.rom
+pc98/itf.rom|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/itf.rom
+pc98/sound.rom|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/sound.rom
+pc98/2608_bd.wav|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/2608_bd.wav
+pc98/2608_sd.wav|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/2608_sd.wav
+pc98/2608_top.wav|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/2608_top.wav
+pc98/2608_hh.wav|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/2608_hh.wav
+pc98/2608_tom.wav|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/2608_tom.wav
+pc98/2608_rim.wav|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/2608_rim.wav
 
 
 
