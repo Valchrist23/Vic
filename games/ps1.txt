@@ -1,4 +1,5 @@
 3Xtreme|https://archive.org/download/psxchd1/3Xtreme%20%28USA%29.chd
+Alone In The Dark Disc |https://archive.org/download/ps1-rip-chd-ck/Alone%20in%20the%20Dark%20-%20The%20New%20Nightmare%20%5BDisc%201%5D.chd
 Area 51|https://archive.org/download/psxchda/Area%2051%20%28USA%29.chd
 Bloody Roar II|https://archive.org/download/psx-chd-roms-b/Bloody%20Roar%20II%20%28USA%29.chd
 Breath Of Fire III|https://archive.org/download/ps1lollo/Breath%20of%20Fire%20III%20%28USA%29%20%5BT-It%20by%20SadNES%20cITy%20v1.0%5D.chd
@@ -83,8 +84,10 @@ Tomba! 2 The Evil Swine Return|https://archive.org/download/ps1lollo/Tomba%21%20
 Tony Hawk Pro Skater|https://archive.org/download/chd_psx/CHD-PSX-USA/Tony%20Hawk%27s%20Pro%20Skater%20%28USA%29.chd
 Tony Hawk Pro Skater 2|https://archive.org/download/chd_psx/CHD-PSX-USA/Tony%20Hawk%27s%20Pro%20Skater%202%20%28USA%29.chd
 Tony Hawk Pro Skater 3|https://archive.org/download/chd_psx/CHD-PSX-USA/Tony%20Hawk%27s%20Pro%20Skater%203%20%28USA%29.chd
+Vagrant Story|https://archive.org/download/ps1-rip-chd-ck/Vagrant%20Story.chd
 Valkyrie Profile|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Valkyrie%20Profile.pbp
 Vampire Hunter D|https://archive.org/download/psx-chd-roms-u-z/Vampire%20Hunter%20D%20%28USA%29.chd  
+Vampire Hunter D Option 2|https://archive.org/download/ps1-rip-chd-ck/Vampire%20Hunter%20D.chd
 Vandal Hearts|https://archive.org/download/psx-chd-roms-u-z/Vandal%20Hearts%20%28USA%29.chd
 Vandal Hearts 2|https://archive.org/download/psx-chd-roms-u-z/Vandal%20Hearts%20II%20%28USA%29.chd
 Wild Arms|https://archive.org/download/psx-chd-roms-u-z/Wild%20Arms%20%28USA%29.chd
