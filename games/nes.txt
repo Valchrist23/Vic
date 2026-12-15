@@ -93,7 +93,7 @@ Ironsword: Wizards & Warriors II|https://archive.org/download/famicomnes-games/I
 Wizards & Warriors|https://archive.org/download/famicomnes-games/Wizards.Warriors%28U%29.zip/Wizards%20%26%20Warriors%20%28U%29.nes
 Wrath of the Black Manta|https://archive.org/download/famicomnes-games/Wrath.of.the.Black.Manta(U).zip
 Wolverine|https://archive.org/download/famicomnes-games/Wolverine%28U%29.zip
-The Legend of Zelda|https://archive.org/download/famicomnes-games/ZELDA.zip
+Legend of Zelda, The (USA)|https://archive.org/download/famicomnes-games/ZELDA.zip
 Zelda II - The Adventure of Link (USA)|https://archive.org/download/famicomnes-games/ZELDA2.zip
 
 
