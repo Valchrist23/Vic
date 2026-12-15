@@ -71,7 +71,7 @@ Star Wars - The Empire Strikes Back|https://archive.org/download/star-wars-the-e
 Strider|https://archive.org/download/star-wars-the-empire-strikes-back-usa/Strider%20%28USA%29.zip/Strider%20%28USA%29.nes
 Mario Bros.|https://archive.org/download/star-wars-the-empire-strikes-back-usa/Mario%20Bros.%20%28World%29.zip/Mario%20Bros.%20%28World%29.nes
 Super Mario Brothers 2|https://archive.org/download/star-wars-the-empire-strikes-back-usa/Super%20Mario%20Bros.%202%20%28USA%29.zip/Super%20Mario%20Bros.%202%20%28USA%29.nes
-Super Mario Brothers 3|https://archive.org/download/star-wars-the-empire-strikes-back-usa/Super%20Mario%20Bros.%203%20%28USA%29.zip/Super%20Mario%20Bros.%203%20%28USA%29.nes
+Super Mario Bros. 3 (USA)|https://archive.org/download/star-wars-the-empire-strikes-back-usa/Super%20Mario%20Bros.%203%20%28USA%29.zip/Super%20Mario%20Bros.%203%20%28USA%29.nes
 Super Mario World|https://archive.org/download/famicomnes-games/Super.Mario.World.zip
 Super Robin Hood|https://archive.org/download/famicomnes-games/Super.Robin.Hood.zip       
 Swamp.Thing(U)|https://archive.org/download/famicomnes-games/Swamp.Thing%28U%29.zip
@@ -93,8 +93,8 @@ Ironsword - Wizards & Warriors 2|https://archive.org/download/famicomnes-games/I
 Wizards & Warriors|https://archive.org/download/famicomnes-games/Wizards.Warriors%28U%29.zip/Wizards%20%26%20Warriors%20%28U%29.nes
 Wrath of.the.Black.Manta(U)|https://archive.org/download/famicomnes-games/Wrath.of.the.Black.Manta(U).zip
 Wolverine|https://archive.org/download/famicomnes-games/Wolverine%28U%29.zip
-The Legend Of Zelda|https://archive.org/download/famicomnes-games/ZELDA.zip
-Zelda II - The Adventure of Link|https://archive.org/download/famicomnes-games/ZELDA2.zip
+The Legend of Zelda (USA)|https://archive.org/download/famicomnes-games/ZELDA.zip
+Zelda II - The Adventure of Link (USA)|https://archive.org/download/famicomnes-games/ZELDA2.zip
 
 
 
