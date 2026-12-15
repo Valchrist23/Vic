@@ -3,13 +3,13 @@ Bloody Roar 3|https://archive.org/download/ps2chd/Bloody%20Roar%203.chd
 Bloody Roar 4|https://archive.org/download/ps2chd/Bloody%20Roar%204%20.chd
 Capcom vs. SNK 2 - Mark of the Millennium 2001|https://archive.org/download/ps2chd/Capcom%20vs.%20SNK%202%20-%20Mark%20of%20the%20Millennium%202001%20.chd
 Castlevania - Curse of Darkness|https://archive.org/download/ps2chd/Castlevania%20-%20Curse%20of%20Darkness%20.chd
-Castlevania Lament Of Innocence|https://archive.org/download/ps2chd/Castlevania%20-%20Lament%20of%20Innocence%20.chd
-Chaos Legion|https://archive.org/download/chaos-legion-usa-en-ja-fr-es/Chaos%20Legion%20%28USA%29%20%28En%2CJa%2CFr%2CEs%29.chd
-DOA 2 Hardcore|https://archive.org/download/ps2chd/DOA2%20-%20Hardcore.chd
+Castlevania - Lament of Innocence (USA)|https://archive.org/download/ps2chd/Castlevania%20-%20Lament%20of%20Innocence%20.chd
+Chaos Legion (USA)|https://archive.org/download/chaos-legion-usa-en-ja-fr-es/Chaos%20Legion%20%28USA%29%20%28En%2CJa%2CFr%2CEs%29.chd
+Dead or Alive 2 - Hardcore (USA)|https://archive.org/download/ps2chd/DOA2%20-%20Hardcore.chd
 Devil May Cry|https://archive.org/download/ps2chd/Devil%20May%20Cry.chd
-Devil May Cry 2 cd1|https://archive.org/download/ps2chd/Devil%20May%20Cry%202%20%28Disc%201%29.chd
-Devil May Cry 2 cd2|https://archive.org/download/ps2chd/Devil%20May%20Cry%202%20%28Disc%202%29.chd
-Devil May Cry 3|https://archive.org/download/ps2chd/Devil%20May%20Cry%203%20-%20Dante%27s%20Awakening%20%28Special%20Edition%29.chd
+Devil May Cry 2 (USA)|https://archive.org/download/ps2chd/Devil%20May%20Cry%202%20%28Disc%201%29.chd
+Devil May Cry 2 (USA)|https://archive.org/download/ps2chd/Devil%20May%20Cry%202%20%28Disc%202%29.chd
+Devil May Cry 3 - Dante's Awakening (USA|https://archive.org/download/ps2chd/Devil%20May%20Cry%203%20-%20Dante%27s%20Awakening%20%28Special%20Edition%29.chd
 Fatal Frame|https://archive.org/download/ps2chd/Fatal%20Frame%20.chd
 Fatal Frame II Crimson Butterfly|https://archive.org/download/ps2chd/Fatal%20Frame%20II%20-%20Crimson%20Butterfly%20.chd
 Fatal Frame III The Tormented|https://archive.org/download/ps2chd/Fatal%20Frame%20III%20-%20The%20Tormented%20.chd
@@ -25,9 +25,9 @@ Onimusha Blade Warriors|https://archive.org/download/ps2chd/Onimusha%20-%20Blade
 Onimusha Warlords|https://archive.org/download/ps2chd/Onimusha%20-%20Warlords.chd
 Onimusha 2 - Samurai's Destiny|https://archive.org/download/ps2chd/Onimusha%202%20-%20Samurai%27s%20Destiny%20.chd
 Onimusha 3 - Demon Siege|https://archive.org/download/ps2chd/Onimusha%203%20-%20Demon%20Siege%20.chd
-Prince Of Persia The Sands Of Time|https://archive.org/download/ps2chd/Prince%20of%20Persia%20-%20The%20Sands%20of%20Time.chd
-Prince Of Persia Warrior Within|https://archive.org/download/ps2chd/Prince%20of%20Persia%20-%20Warrior%20Within.chd
-Prince Of Persia The Two Thrones|https://archive.org/download/ps2chd/Prince%20of%20Persia%20-%20The%20Two%20Thrones.chd
+Prince of Persia - The Sands of Time (USA)|https://archive.org/download/ps2chd/Prince%20of%20Persia%20-%20The%20Sands%20of%20Time.chd
+Prince of Persia - Warrior Within (USA)|https://archive.org/download/ps2chd/Prince%20of%20Persia%20-%20Warrior%20Within.chd
+Prince of Persia - The Two Thrones (USA)|https://archive.org/download/ps2chd/Prince%20of%20Persia%20-%20The%20Two%20Thrones.chd
 Red Dead Revolver|https://archive.org/download/ps2chd/Red%20Dead%20Revolver%20.chd
 Resident Evil Code Veronica|https://archive.org/download/ps2chd/Resident%20Evil%20-%20Code%20-%20Veronica%20X%20%28Dublado%29%20%28USA%29.cso
 Resident Evil Outbreak|https://archive.org/download/ps2chd/Resident%20Evil%20-%20Outbreak.chd
