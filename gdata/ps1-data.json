@@ -25,7 +25,7 @@
       "url": "https://archive.org/download/psxchda/Area%2051%20%28USA%29.chd"
     }, 
     {  
-      "title": "Breath Of Fire III",
+      "title": "Breath Of Fire III (USA)",
       "system": "ps1",
       "fileName": "Breath Of Fire (USA).chd",
       "cover": "https://images.launchbox-app.com//e064fc74-3530-4a33-b87c-f3b9c2e3778a.png",
@@ -229,7 +229,7 @@
       "url": "https://archive.org/download/psx-chd-roms-m/Mega%20Man%20X6%20%28USA%29.chd"
     },
     {
-      "title": "Breath Of Fire III",
+      "title": "Breath Of Fire III (USA)",
       "system": "ps1",
       "fileName": "Breath Of Fire III.chd",
       "cover": "https://images.launchbox-app.com/e064fc74-3530-4a33-b87c-f3b9c2e3778a.png",
@@ -285,7 +285,7 @@
       "manual": "https://archive.org/download/SonyPlaystationManuals/Metal%20Gear%20Solid%20%28USA%29%20%28Disc%201%29.pdf",
       "logo": "https://gamesdb-images.launchbox.gg/r2_4afff946-6d09-4523-b99f-9791a6bcbc3d.png",
       "gameplay": "https://www.youtube.com/watch?v=_zrvEmP41-s",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/metalgearsolidost.m3u",
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1metalgearsolid.m3u",
       "url": "https://archive.org/download/metal-gear-solid-usa_202507/Metal%20Gear%20Solid%20%28USA%29.PBP"
     },
     {
