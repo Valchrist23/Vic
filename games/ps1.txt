@@ -58,11 +58,11 @@ Resident Evil 1.5|https://archive.org/download/ps1-rip-chd-ck/Resident%20Evil%20
 Resident Evil 2 Leons Disc|https://archive.org/download/ps1-rip-chd-ck/Resident%20Evil%202%20%5BDisc%201%20-%20Leon%5D.chd
 Resident Evil 2 Claires Disc|https://archive.org/download/ps1-rip-chd-ck/Resident%20Evil%202%20%5BDisc%202%20-%20Claire%5D.chd
 Resident Evil 2|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Resident%20Evil%202.pbp
-Resident Evil 3 Nemesis|https://archive.org/download/chd_psx/CHD-PSX-USA/Resident%20Evil%203%20-%20Nemesis%20%28USA%29.chd
+Resident Evil 3|https://archive.org/download/chd_psx/CHD-PSX-USA/Resident%20Evil%203%20-%20Nemesis%20%28USA%29.chd
 Silent Hill|https://archive.org/download/chd_psx/CHD-PSX-USA/Silent%20Hill%20%28USA%29.chd
-Silent Hill Option 2|https://archive.org/download/ps1-rip-chd-ck/Silent%20Hill.chd
-Spyro: Year of the Dragon|https://archive.org/download/chd_psx/CHD-PSX-USA/Spyro%20-%20Year%20of%20the%20Dragon%20%28USA%29.chd
-Spyro 2: Ripto's Rage!|https://archive.org/download/chd_psx/CHD-PSX-USA/Spyro%202%20-%20Ripto%27s%20Rage%21%20%28USA%29.chd
+Silent Hill|https://archive.org/download/ps1-rip-chd-ck/Silent%20Hill.chd
+Spyro: Year of the Dragon (USA)|https://archive.org/download/chd_psx/CHD-PSX-USA/Spyro%20-%20Year%20of%20the%20Dragon%20%28USA%29.chd
+Spyro 2: Ripto's Rage! (USA)|https://archive.org/download/chd_psx/CHD-PSX-USA/Spyro%202%20-%20Ripto%27s%20Rage%21%20%28USA%29.chd
 Street Fighter Alpha 3 no|https://archive.org/download/chd_psx/CHD-PSX-USA/Street%20Fighter%20Alpha%203%20%28USA%29.chd
 Street Fighter Alpha 3|https://archive.org/download/psx-chd-roms-s/Street%20Fighter%20Alpha%203%20%28USA%29.chd
 Strider|https://archive.org/download/ps1lollo/Strider%20%28USA%29.chd
@@ -77,7 +77,7 @@ Tetris Plus|https://archive.org/download/ps1-rip-chd-ck/Tetris%20Plus.chd
 Tetris X|https://archive.org/download/ps1-rip-chd-ck/Tetris%20X.chd
 Tomb Raider|https://archive.org/download/chd_psx/CHD-PSX-USA/Tomb%20Raider%20%28USA%29.chd
 Tomb Raider 2|https://archive.org/download/chd_psx/CHD-PSX-USA/Tomb%20Raider%20II%20-%20Starring%20Lara%20Croft%20%28USA%29.chd
-Tomb Raider III: Adventures of Lara Croft|https://archive.org/download/chd_psx/CHD-PSX-USA/Tomb%20Raider%20III%20-%20Adventures%20of%20Lara%20Croft%20%28USA%29.chd
+Lara Croft Tomb Raider III|https://archive.org/download/chd_psx/CHD-PSX-USA/Tomb%20Raider%20III%20-%20Adventures%20of%20Lara%20Croft%20%28USA%29.chd
 Tomb Raider Chronicles|https://archive.org/download/chd_psx/CHD-PSX-USA/Tomb%20Raider%20Chronicles%20%28USA%29.chd
 Tomba!|https://archive.org/download/ps1lollo/Tomba%21%20%28USA%29.chd
 Tombi! 2: The Evil Swine Return|https://archive.org/download/ps1lollo/Tomba%21%202%20-%20The%20Evil%20Swine%20Return%20%28USA%29.chd
@@ -89,6 +89,6 @@ Valkyrie Profile|https://archive.org/download/cylums-playstation-rom-collection/
 Vampire Hunter D|https://archive.org/download/psx-chd-roms-u-z/Vampire%20Hunter%20D%20%28USA%29.chd  
 Vampire Hunter D Option 2|https://archive.org/download/ps1-rip-chd-ck/Vampire%20Hunter%20D.chd
 Vandal Hearts|https://archive.org/download/psx-chd-roms-u-z/Vandal%20Hearts%20%28USA%29.chd
-Vandal Hearts 2|https://archive.org/download/psx-chd-roms-u-z/Vandal%20Hearts%20II%20%28USA%29.chd
+Vandal Hearts II (USA)|https://archive.org/download/psx-chd-roms-u-z/Vandal%20Hearts%20II%20%28USA%29.chd
 Wild Arms|https://archive.org/download/psx-chd-roms-u-z/Wild%20Arms%20%28USA%29.chd
 Wild Arms 2|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Wild%20Arms%202.pbp
