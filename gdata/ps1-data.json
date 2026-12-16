@@ -25,6 +25,18 @@
       "url": "https://archive.org/download/psxchda/Area%2051%20%28USA%29.chd"
     }, 
     {  
+      "title": "Breath Of Fire III",
+      "system": "ps1",
+      "fileName": "Breath Of Fire (USA).chd",
+      "cover": "https://images.launchbox-app.com//e064fc74-3530-4a33-b87c-f3b9c2e3778a.png",
+      "disc": "https://images.launchbox-app.com//a3d6b011-9a73-4bb1-b1f1-28aca699cfae.png",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Breath%20of%20Fire%20III%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//7e5f46b1-fdd5-411f-9ab3-6c24dbe141ba.png",
+      "gameplay": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1breathoffire3.m3u",
+      "url": "https://archive.org/download/psx-chd-roms-b/Bloody%20Roar%20II%20%28USA%29.chd"
+    },
+    {  
       "title": "Bloody Roar II",
       "system": "ps1",
       "fileName": "Bloody Roar II (USA).chd",
