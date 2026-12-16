@@ -37,7 +37,7 @@ Koudelka|https://archive.org/download/psx-chd-roms-k/Koudelka%20%28USA%29%20%28D
 Legend of Dragoon, The (Disc 1)|https://archive.org/download/final-fantasy-viii-usa_202507/Legend%20of%20Dragoon%2C%20The%20%28USA%29.PBP
 The Super Dimension Fortress Macross: Do You Remember Love?|https://archive.org/download/ps1-rip-chd-ck/Macross%20-%20The%20Super%20Dimension%20Fortress%20-%20Do%20You%20Remember%20Love%20%5BDisc%201%5D.chd
 Macross Plus (Japan)|https://archive.org/download/ps1-rip-chd-ck/Macross%20Plus%20-%20Game%20Edition.chd
-Macross Digital Mission VFX|https://archive.org/download/ps1-rip-chd-ck/Macross%20VF-X%202.chd
+Macross Digital Mission VF-X (Japan)|https://archive.org/download/ps1-rip-chd-ck/Macross%20VF-X%202.chd
 MediEvil|https://archive.org/download/chd_psx/CHD-PSX-USA/MediEvil%20%28USA%29.chd
 MediEvil II|https://archive.org/download/psx-chd-roms-m/MediEvil%20II%20%28USA%29.chd
 Mega Man X4|https://archive.org/download/psx-chd-roms-m/Mega%20Man%20X4%20%28USA%29.chd
@@ -47,43 +47,43 @@ Mega Man X6|https://archive.org/download/ps1-rip-chd-ck/Megaman%20X5.chd
 Mega Man X6|https://archive.org/download/psx-chd-roms-m/Mega%20Man%20X6%20%28USA%29.chd
 Metal Gear Solid|https://archive.org/download/metal-gear-solid-usa_202507/Metal%20Gear%20Solid%20%28USA%29.PBP
 Metal Gear Solid - VR Missions|https://archive.org/download/psx-chd-roms-m/Metal%20Gear%20Solid%20-%20VR%20Missions%20%28USA%29.chd
-Ogre Battle|https://archive.org/download/ps1-rip-chd-ck/Ogre%20Battle%20-%20The%20March%20of%20the%20Black%20Queen%20%5BLimited%20Edition%5D.chd
+Ogre Battle: The March of the Black Queen|https://archive.org/download/ps1-rip-chd-ck/Ogre%20Battle%20-%20The%20March%20of%20the%20Black%20Queen%20%5BLimited%20Edition%5D.chd
 Parasite Eve|https://archive.org/download/ps1-rip-chd-ck/Parasite%20Eve.chd
 Parasite Eve|https://archive.org/download/metal-gear-solid-usa_202507/Parasite%20Eve%20%28USA%29.PBP|ps1
 Parasite Eve II|https://archive.org/download/metal-gear-solid-usa_202507/Parasite%20Eve%20II%20%28USA%29.PBP|ps1
-Policenauts|https://archive.org/download/metal-gear-solid-usa_202507/Policenauts%20%28Japan%29.PBP
+Policenauts (Japan)|https://archive.org/download/metal-gear-solid-usa_202507/Policenauts%20%28Japan%29.PBP
 Resident Evil 0 Demake|https://archive.org/download/final-fantasy-viii-usa_202507/Resident%20Evil%200%20Demake%20%28v0.1%29.chd
 Resident Evil|https://archive.org/download/chd_psx/CHD-PSX-USA/Resident%20Evil%20-%20Director%27s%20Cut%20-%20Dual%20Shock%20Ver.%20%28USA%29.chd
 Resident Evil 1.5|https://archive.org/download/ps1-rip-chd-ck/Resident%20Evil%201.5.chd
 Resident Evil 2 Leons Disc|https://archive.org/download/ps1-rip-chd-ck/Resident%20Evil%202%20%5BDisc%201%20-%20Leon%5D.chd
 Resident Evil 2 Claires Disc|https://archive.org/download/ps1-rip-chd-ck/Resident%20Evil%202%20%5BDisc%202%20-%20Claire%5D.chd
 Resident Evil 2|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Resident%20Evil%202.pbp
-Resident Evil Nemesis|https://archive.org/download/chd_psx/CHD-PSX-USA/Resident%20Evil%203%20-%20Nemesis%20%28USA%29.chd
+Resident Evil 3 Nemesis|https://archive.org/download/chd_psx/CHD-PSX-USA/Resident%20Evil%203%20-%20Nemesis%20%28USA%29.chd
 Silent Hill|https://archive.org/download/chd_psx/CHD-PSX-USA/Silent%20Hill%20%28USA%29.chd
 Silent Hill Option 2|https://archive.org/download/ps1-rip-chd-ck/Silent%20Hill.chd
-Spyro Year Of The Dragon|https://archive.org/download/chd_psx/CHD-PSX-USA/Spyro%20-%20Year%20of%20the%20Dragon%20%28USA%29.chd
-Spyro 2|https://archive.org/download/chd_psx/CHD-PSX-USA/Spyro%202%20-%20Ripto%27s%20Rage%21%20%28USA%29.chd
+Spyro: Year of the Dragon|https://archive.org/download/chd_psx/CHD-PSX-USA/Spyro%20-%20Year%20of%20the%20Dragon%20%28USA%29.chd
+Spyro 2: Ripto's Rage!|https://archive.org/download/chd_psx/CHD-PSX-USA/Spyro%202%20-%20Ripto%27s%20Rage%21%20%28USA%29.chd
 Street Fighter Alpha 3 no|https://archive.org/download/chd_psx/CHD-PSX-USA/Street%20Fighter%20Alpha%203%20%28USA%29.chd
 Street Fighter Alpha 3|https://archive.org/download/psx-chd-roms-s/Street%20Fighter%20Alpha%203%20%28USA%29.chd
 Strider|https://archive.org/download/ps1lollo/Strider%20%28USA%29.chd
 Strider 2|https://archive.org/download/ps1lollo/Strider%202%20%28USA%29.chd
 Syphon Filter|https://archive.org/download/chd_psx/CHD-PSX-USA/Syphon%20Filter%20%28USA%29.chd
 Syphon Filter 3|https://archive.org/download/chd_psx/CHD-PSX-USA/Syphon%20Filter%203%20%28USA%29.chd
-Tales Of Phantasia|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Translations/Tales%20of%20Phantasia.pbp
+Tales of Phantasia (Japan)|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Translations/Tales%20of%20Phantasia.pbp
 Tekken|https://archive.org/download/ps1lollo/Tekken%20%28USA%29.chd
 Tekken 2|https://archive.org/download/ps1lollo/Tekken%202%20%28USA%29%20%28Rev%201%29.chd
 Tekken 3|https://archive.org/download/ps1lollo/Tekken%203%20%28USA%29.chd
 Tetris Plus|https://archive.org/download/ps1-rip-chd-ck/Tetris%20Plus.chd
 Tetris X|https://archive.org/download/ps1-rip-chd-ck/Tetris%20X.chd
 Tomb Raider|https://archive.org/download/chd_psx/CHD-PSX-USA/Tomb%20Raider%20%28USA%29.chd
-Tob Raider 2|https://archive.org/download/chd_psx/CHD-PSX-USA/Tomb%20Raider%20II%20-%20Starring%20Lara%20Croft%20%28USA%29.chd
-Tomb Raider 3|https://archive.org/download/chd_psx/CHD-PSX-USA/Tomb%20Raider%20III%20-%20Adventures%20of%20Lara%20Croft%20%28USA%29.chd
+Tomb Raider 2|https://archive.org/download/chd_psx/CHD-PSX-USA/Tomb%20Raider%20II%20-%20Starring%20Lara%20Croft%20%28USA%29.chd
+Tomb Raider III: Adventures of Lara Croft|https://archive.org/download/chd_psx/CHD-PSX-USA/Tomb%20Raider%20III%20-%20Adventures%20of%20Lara%20Croft%20%28USA%29.chd
 Tomb Raider Chronicles|https://archive.org/download/chd_psx/CHD-PSX-USA/Tomb%20Raider%20Chronicles%20%28USA%29.chd
 Tomba!|https://archive.org/download/ps1lollo/Tomba%21%20%28USA%29.chd
-Tomba! 2 The Evil Swine Return|https://archive.org/download/ps1lollo/Tomba%21%202%20-%20The%20Evil%20Swine%20Return%20%28USA%29.chd
-Tony Hawk Pro Skater|https://archive.org/download/chd_psx/CHD-PSX-USA/Tony%20Hawk%27s%20Pro%20Skater%20%28USA%29.chd
-Tony Hawk Pro Skater 2|https://archive.org/download/chd_psx/CHD-PSX-USA/Tony%20Hawk%27s%20Pro%20Skater%202%20%28USA%29.chd
-Tony Hawk Pro Skater 3|https://archive.org/download/chd_psx/CHD-PSX-USA/Tony%20Hawk%27s%20Pro%20Skater%203%20%28USA%29.chd
+Tombi! 2: The Evil Swine Return|https://archive.org/download/ps1lollo/Tomba%21%202%20-%20The%20Evil%20Swine%20Return%20%28USA%29.chd
+Tony Hawk's Pro Skater|https://archive.org/download/chd_psx/CHD-PSX-USA/Tony%20Hawk%27s%20Pro%20Skater%20%28USA%29.chd
+Tony Hawk's Pro Skater 2|https://archive.org/download/chd_psx/CHD-PSX-USA/Tony%20Hawk%27s%20Pro%20Skater%202%20%28USA%29.chd
+Tony Hawk's Pro Skater 3|https://archive.org/download/chd_psx/CHD-PSX-USA/Tony%20Hawk%27s%20Pro%20Skater%203%20%28USA%29.chd
 Vagrant Story|https://archive.org/download/ps1-rip-chd-ck/Vagrant%20Story.chd
 Valkyrie Profile|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Valkyrie%20Profile.pbp
 Vampire Hunter D|https://archive.org/download/psx-chd-roms-u-z/Vampire%20Hunter%20D%20%28USA%29.chd  
