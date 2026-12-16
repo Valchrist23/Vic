@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://archive.org/download/batman-the-video-game/417px-Batman_-_NES_-_USA.jpg" group-title="Music",Title Screen
+https://archive.org/download/batman-the-video-game/01%20Title%20Screen.mp3
 #EXTINF:-1 tvg-logo="https://archive.org/download/batman-the-video-game/417px-Batman_-_NES_-_USA.jpg" group-title="Music",'Prologue
 https://archive.org/download/batman-the-video-game/02%20Prologue%20_%20Staff%20Roll.mp3
 #EXTINF:-1 tvg-logo="https://archive.org/download/batman-the-video-game/417px-Batman_-_NES_-_USA.jpg" group-title="Music",Streets Of Desolation
