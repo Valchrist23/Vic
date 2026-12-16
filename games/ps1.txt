@@ -24,20 +24,20 @@ Final Fantasy VII|https://archive.org/download/final-fantasy-viii-usa_202507/Fin
 Final Fantasy VIII|https://archive.org/download/final-fantasy-viii-usa_202507/Final%20Fantasy%20VIII%20%28USA%29.PBP
 G-Force|https://archive.org/download/kagaku-ninjatai-gatchaman-the-shooting-jp-2002-shoot-em-up-pbp-playstation/Kagaku%20Ninjatai%20Gatchaman%20-%20The%20Shooting%20%28JP%29%20%282002%29%20%28Shoot%20Em%20Up%29%20%28PBP%29%20%28Playstation%29.zip/Kagaku%20Ninjatai%20Gatchaman%20-%20The%20Shooting%20%28JP%29%20%282002%29%20%28Shoot%20Em%20Up%29%20%28PBP%29%20%28Playstation%29.PBP
 Gex|https://archive.org/download/psx-chd-roms-g/Gex%20%28USA%29.chd
-Gex Enter the Gecko|https://archive.org/download/psx-chd-roms-g/Gex%20-%20Enter%20the%20Gecko%20%28USA%29.chd
-Gex 3 Deep Cover Gecko|https://archive.org/download/psx-chd-roms-g/Gex%203%20-%20Deep%20Cover%20Gecko%20%28USA%29.chd
-Ghost In The Shell|https://archive.org/download/psx-chd-roms-g/Ghost%20in%20the%20Shell%20%28USA%29.chd
-Gradius Gaiden|https://archive.org/download/psx-chd-roms-g/Gradius%20Gaiden%20%28Japan%29.chd
+Gex: Enter the Gecko (USA)|https://archive.org/download/psx-chd-roms-g/Gex%20-%20Enter%20the%20Gecko%20%28USA%29.chd
+Gex 3: Deep Cover Gecko (USA)|https://archive.org/download/psx-chd-roms-g/Gex%203%20-%20Deep%20Cover%20Gecko%20%28USA%29.chd
+Ghost in the Shell (USA)|https://archive.org/download/psx-chd-roms-g/Ghost%20in%20the%20Shell%20%28USA%29.chd
+Gradius Gaiden (USA)|https://archive.org/download/psx-chd-roms-g/Gradius%20Gaiden%20%28Japan%29.chd
 Gran Turismo|https://archive.org/download/psx-chd-roms-g/Gran%20Turismo%20%28USA%29.chd
-Grand Thef Auto|https://archive.org/download/psx-chd-roms-g/Grand%20Theft%20Auto%20%28USA%29.chd
-Guardians Crusade|https://archive.org/download/psx-chd-roms-g/Guardian%27s%20Crusade%20%28USA%29.chd
-Guilty Grear|https://archive.org/download/psx-chd-roms-g/Guilty%20Gear%20%28USA%29.chd
-G. Darius|https://archive.org/download/psx-chd-roms-g/G.%20Darius%20%28USA%29.chd
+Grand Theft Auto (USA)|https://archive.org/download/psx-chd-roms-g/Grand%20Theft%20Auto%20%28USA%29.chd
+Guardian's Crusade (USA)|https://archive.org/download/psx-chd-roms-g/Guardian%27s%20Crusade%20%28USA%29.chd
+Guilty Gear (USA)|https://archive.org/download/psx-chd-roms-g/Guilty%20Gear%20%28USA%29.chd
+G-Darius (USA)|https://archive.org/download/psx-chd-roms-g/G.%20Darius%20%28USA%29.chd
 Koudelka|https://archive.org/download/psx-chd-roms-k/Koudelka%20%28USA%29%20%28Disc%201%29.chd
-The Legend Of Dragoon|https://archive.org/download/final-fantasy-viii-usa_202507/Legend%20of%20Dragoon%2C%20The%20%28USA%29.PBP
-Macross Super Dimentional Fortress|https://archive.org/download/ps1-rip-chd-ck/Macross%20-%20The%20Super%20Dimension%20Fortress%20-%20Do%20You%20Remember%20Love%20%5BDisc%201%5D.chd
-Macross Plus|https://archive.org/download/ps1-rip-chd-ck/Macross%20Plus%20-%20Game%20Edition.chd
-Macross-VFX|https://archive.org/download/ps1-rip-chd-ck/Macross%20VF-X%202.chd
+The Legend of Dragoon (USA)|https://archive.org/download/final-fantasy-viii-usa_202507/Legend%20of%20Dragoon%2C%20The%20%28USA%29.PBP
+The Super Dimension Fortress Macross: Do You Remember Love?|https://archive.org/download/ps1-rip-chd-ck/Macross%20-%20The%20Super%20Dimension%20Fortress%20-%20Do%20You%20Remember%20Love%20%5BDisc%201%5D.chd
+Macross Plus: Game Edition|https://archive.org/download/ps1-rip-chd-ck/Macross%20Plus%20-%20Game%20Edition.chd
+Macross Digital Mission VF-X|https://archive.org/download/ps1-rip-chd-ck/Macross%20VF-X%202.chd
 MediEvil|https://archive.org/download/chd_psx/CHD-PSX-USA/MediEvil%20%28USA%29.chd
 MediEvil II|https://archive.org/download/psx-chd-roms-m/MediEvil%20II%20%28USA%29.chd
 Mega Man X4|https://archive.org/download/psx-chd-roms-m/Mega%20Man%20X4%20%28USA%29.chd
