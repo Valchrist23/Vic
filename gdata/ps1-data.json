@@ -347,6 +347,19 @@
       "gameplay": "https://www.youtube.com/watch?v=dqCX_LL7_88",
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1silenthill.m3u",
       "url": "https://archive.org/download/chd_psx/CHD-PSX-USA/Silent%20Hill%20%28USA%29.chd"
+     },
+     {
+      "title": "Street Fighter Alpha 3",         
+      "system": "ps1",
+      "fileName": "Street Fighter Alpha 3 (USA).chd",
+      "cover": "https://images.launchbox-app.com//ac6220fe-6681-4f54-865c-74dcf1e2ec26.png",
+      "disc": "https://gamesdb-images.launchbox-app.com/r2_fa806201-aa31-4b97-8397-2f2475d03e84.png",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Street%20Fighter%20Alpha%203%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//9339d8fd-bcf0-4de2-aa3a-7a73ab43828b.png",
+      "gameplay": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1streetfighteralpha3.m3u",
+      "url": "https://archive.org/download/psx-chd-roms-s/Street%20Fighter%20Alpha%203%20%28USA%29.chd"
      }
+    
 ]
 }
