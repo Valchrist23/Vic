@@ -13,10 +13,10 @@ Clock Tower II (USA)|https://archive.org/download/chd_psx/CHD-PSX-USA/Clock%20To
 Clock Tower II - The Struggle Within|https://archive.org/download/psx-chd-roms-c/Clock%20Tower%20II%20-%20The%20Struggle%20Within%20%28USA%29.chd
 Cool Boarders 3|https://archive.org/download/psx-chd-roms-c/Cool%20Boarders%203%20%28USA%29.chd
 Dino Crisis 2|https://archive.org/download/psx-chd-roms-d/Dino%20Crisis%202%20%28USA%29.chd
-Einhänder (USA)|https://archive.org/download/final-fantasy-viii-usa_202507/Einhaender%20%28USA%29.chd
+Einhander (USA)|https://archive.org/download/final-fantasy-viii-usa_202507/Einhaender%20%28USA%29.chd
 Ehrgeiz - God Bless the Ring|https://archive.org/download/final-fantasy-viii-usa_202507/Ehrgeiz%20-%20God%20Bless%20the%20Ring%20%28USA%29.chd
 Fear Effect|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Fear%20Effect.pbp
-Fear Effect 2 Retro Helix|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Fear%20Effect%202%20-%20Retro%20Helix.pbp
+Fear Effect 2 Retro Helix (USA)|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Fear%20Effect%202%20-%20Retro%20Helix.pbp
 Final Fantasy Chronicles|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Final%20Fantasy%20Chronicles%20%28Chrono%20Trigger%29.pbp
 Final Fantasy V|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Final%20Fantasy%20Anthology%20%28Final%20Fantasy%20V%29.pbp
 Final Fantasy Anthology|https://archive.org/download/cylums-playstation-rom-collection/Cylum%27s%20PlayStation%20ROM%20Collection%20%2802-22-2021%29/Final%20Fantasy%20Anthology%20%28Final%20Fantasy%20VI%29.pbp
@@ -34,10 +34,10 @@ Guardian's Crusade (USA)|https://archive.org/download/psx-chd-roms-g/Guardian%27
 Guilty Gear (USA)|https://archive.org/download/psx-chd-roms-g/Guilty%20Gear%20%28USA%29.chd
 G-Darius (USA)|https://archive.org/download/psx-chd-roms-g/G.%20Darius%20%28USA%29.chd
 Koudelka|https://archive.org/download/psx-chd-roms-k/Koudelka%20%28USA%29%20%28Disc%201%29.chd
-The Legend of Dragoon (USA)|https://archive.org/download/final-fantasy-viii-usa_202507/Legend%20of%20Dragoon%2C%20The%20%28USA%29.PBP
+Legend of Dragoon, The (Disc 1)|https://archive.org/download/final-fantasy-viii-usa_202507/Legend%20of%20Dragoon%2C%20The%20%28USA%29.PBP
 The Super Dimension Fortress Macross: Do You Remember Love?|https://archive.org/download/ps1-rip-chd-ck/Macross%20-%20The%20Super%20Dimension%20Fortress%20-%20Do%20You%20Remember%20Love%20%5BDisc%201%5D.chd
 Macross Plus: Game Edition|https://archive.org/download/ps1-rip-chd-ck/Macross%20Plus%20-%20Game%20Edition.chd
-Macross Digital Mission VF-X|https://archive.org/download/ps1-rip-chd-ck/Macross%20VF-X%202.chd
+Macross Digital Mission VFX|https://archive.org/download/ps1-rip-chd-ck/Macross%20VF-X%202.chd
 MediEvil|https://archive.org/download/chd_psx/CHD-PSX-USA/MediEvil%20%28USA%29.chd
 MediEvil II|https://archive.org/download/psx-chd-roms-m/MediEvil%20II%20%28USA%29.chd
 Mega Man X4|https://archive.org/download/psx-chd-roms-m/Mega%20Man%20X4%20%28USA%29.chd
