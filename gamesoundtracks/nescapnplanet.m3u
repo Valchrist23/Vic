@@ -1,0 +1,30 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Title Screen
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/01.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Cutscene Theme 1
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/02.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Cutscene Theme 2
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/03.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Summoning Captain Planet
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/04.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Stage 1
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/05.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Boss Battle
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/06.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Stage Clear
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/07.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Stage 2 - Part 1
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/08.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Stage 2 - Part 2
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/09.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Stage 3
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/10.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Stage 4
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/11.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Stage 5
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/12.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Ending
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/13.mp3
+#EXTINF:-1 tvg-logo="https://images.launchbox-app.com//5b4a64eb-ffc0-4e8c-9d1b-f08cbc38b731.png" group-title="Music",Unknown Theme (Unused)
+https://fi.zophar.net/soundfiles/nintendo-nes-nsf/captain-planet-and-the-planeteers/14.mp3
+```
