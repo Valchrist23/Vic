@@ -36,6 +36,18 @@
       "url": "https://archive.org/download/snesromsetcompleate/Aladdin%20%28U%29%20%5B%21%5D.zip"
     },
     {
+      "title": "Axelay",
+      "system": "snes",
+      "fileName": "Axelay.zip",
+      "cover": "https://images.launchbox-app.com//87814e43-ab52-4438-9cd8-7796c68ef925.png",
+      "disc": "https://images.launchbox-app.com//54d14366-ba49-43ca-8e42-723102553aed.png",
+      "manual": "https://archive.org/download/snes-manual-archive/Disney%27s%20Aladdin%20%28USA%29.pdf",
+      "logo": "https://gamesdb-images.launchbox-app.com/r2_f0996b4d-ffa3-4572-82af-884989a0c2ee.png",
+      "gameplay": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/snesaxelay.m3u",
+      "url": "https://archive.org/download/snesromsetcompleate/Axelay%20%28U%29%20%5B%21%5D.zip"
+    },
+    {
       "title": "Super Mario All-Stars + Super Mario World",
       "system": "snes",
       "fileName": "Super Mario All-Stars + Super Mario World (U) [!].zip",
