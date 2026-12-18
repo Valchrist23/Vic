@@ -2115,20 +2115,6 @@
     "url": null
   },
   {
-    "title": "Devil May Cry 3: Dante's Awakening",
-    "fileName": "Devil May Cry 3_ Dante's Awakening",
-    "system": "ps2",
-    "cover": null,
-    "disc": null,
-    "manual": null,
-    "logo": null,
-    "gameplay": null,
-    "soundtrack": null,
-    "genres": "Action",
-    "released": 2005,
-    "url": null
-  },
-  {
     "title": "Dragon Quest VIII: Journey of the Cursed King",
     "fileName": "Dragon Quest VIII_ Journey of the Cursed King",
     "system": "ps2",
@@ -2140,6 +2126,20 @@
     "soundtrack": null,
     "genres": "Role-playing (RPG)",
     "released": 2004,
+    "url": null
+  },
+  {
+    "title": "Devil May Cry",
+    "fileName": "Devil May Cry",
+    "system": "ps2",
+    "cover": "https://images.launchbox-app.com//47e0967e-08b2-4835-9579-5188eed32c25.png",
+    "disc": "https://images.launchbox-app.com//bdc2c15c-6fb3-4085-99ea-70bfc78a76ce.png",
+    "manual": "https://archive.org/download/SonyPlaystation2Manuals_201812/Devil%20May%20Cry%20%28USA%29.pdf",
+    "logo": "https://gamesdb-images.launchbox-app.com/r2_e979bc4c-aa10-4d0b-8f7f-14567ea0da2a.png",
+    "gameplay": null,
+    "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps2devilmaycry.m3u",
+    "genres": "Action",
+    "released": 2001,
     "url": null
   },
   {
@@ -2168,20 +2168,6 @@
     "soundtrack": null,
     "genres": "Strategy / tactics, Role-playing (RPG)",
     "released": 2003,
-    "url": null
-  },
-  {
-    "title": "Devil May Cry",
-    "fileName": "Devil May Cry",
-    "system": "ps2",
-    "cover": null,
-    "disc": null,
-    "manual": null,
-    "logo": null,
-    "gameplay": null,
-    "soundtrack": null,
-    "genres": "Action",
-    "released": 2001,
     "url": null
   },
   {
