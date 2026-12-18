@@ -1538,7 +1538,21 @@
     "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevanialamentof%20innocence.m3u",
     "genres": "Action",
     "released": 2003,
-    "url": null
+    "url": null 
+  },
+  {
+    "title": "Castlevania: Curse of Darkness",
+    "fileName": "Castlevania Curse of Darkness.chd",
+    "system": "ps2",
+    "cover": "https://images.launchbox-app.com//75c222ad-1040-4d0b-a878-5908ec5790f6.png",
+    "disc": "https://gamesdb-images.launchbox-app.com/r2_668863d0-9fdb-46a9-8db1-cf3fbb589f4f.png",
+    "manual": "https://archive.org/download/kirklands-manual-labor-sony-playstation-2-usa-4k-version/Castlevania-%20Lament%20of%20Innocence%20%28USA%29.pdf",
+    "logo": "https://images.launchbox-app.com//68280c8d-f717-42c1-a585-1c27d964190c.png",
+    "gameplay": null,
+    "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevaniacurseofdarkness.m3u",
+    "genres": "Action",
+    "released": 2005,
+    "url": null   
   },
   {
     "title": "Chessmaster",
