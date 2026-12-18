@@ -25,9 +25,9 @@ Onimusha Blade Warriors|https://archive.org/download/ps2chd/Onimusha%20-%20Blade
 Onimusha Warlords|https://archive.org/download/ps2chd/Onimusha%20-%20Warlords.chd
 Onimusha 2 - Samurai's Destiny|https://archive.org/download/ps2chd/Onimusha%202%20-%20Samurai%27s%20Destiny%20.chd
 Onimusha 3 - Demon Siege|https://archive.org/download/ps2chd/Onimusha%203%20-%20Demon%20Siege%20.chd
-Prince of Persia - The Sands of Time (USA)|https://archive.org/download/ps2chd/Prince%20of%20Persia%20-%20The%20Sands%20of%20Time.chd
-Prince of Persia - Warrior Within (USA)|https://archive.org/download/ps2chd/Prince%20of%20Persia%20-%20Warrior%20Within.chd
-Prince of Persia - The Two Thrones (USA)|https://archive.org/download/ps2chd/Prince%20of%20Persia%20-%20The%20Two%20Thrones.chd
+Prince of Persia - The Sands of Time|https://archive.org/download/ps2chd/Prince%20of%20Persia%20-%20The%20Sands%20of%20Time.chd
+Prince of Persia - Warrior Within (USA) (En,Fr,Es)|https://archive.org/download/ps2chd/Prince%20of%20Persia%20-%20Warrior%20Within.chd
+Prince of Persia - The Two Thrones (USA) (En,Fr,Es)|https://archive.org/download/ps2chd/Prince%20of%20Persia%20-%20The%20Two%20Thrones.chd
 Red Dead Revolver|https://archive.org/download/ps2chd/Red%20Dead%20Revolver%20.chd
 Resident Evil Code Veronica|https://archive.org/download/ps2chd/Resident%20Evil%20-%20Code%20-%20Veronica%20X%20%28Dublado%29%20%28USA%29.cso
 Resident Evil Outbreak|https://archive.org/download/ps2chd/Resident%20Evil%20-%20Outbreak.chd
