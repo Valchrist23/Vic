@@ -1,7 +1,7 @@
 
 #EXTM3U
 
-#EXTINF:-1 tvg-id="Track 01" tvg-name="- 01. Title Theme" tvg-logo="https://images.launchbox-app.com//47e0967e-08b2-4835-9579-5188eed32c25.png" group-title="music" type="album",Bloody Puppets
+#EXTINF:-1 tvg-id="Track 01" tvg-name="- 01. Bloody Puppets" tvg-logo="https://images.launchbox-app.com//47e0967e-08b2-4835-9579-5188eed32c25.png" group-title="music" type="album",Bloody Puppets
 https://fi.zophar.net/soundfiles/playstation2-psf2/devil-may-cry/01%20Curse%20of%20the%20Bloody%20Puppets.mp3
 
 #EXTINF:-1 tvg-id="Track 02" tvg-name="- 02. Divinity Statue" tvg-logo="https://images.launchbox-app.com//47e0967e-08b2-4835-9579-5188eed32c25.png" group-title="music" type="album",Divinity Statue
