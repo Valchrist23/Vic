@@ -122,6 +122,11 @@ fbneo/ngp.zip|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Arcad
 fbneo/spectrum.zip|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Arcade/Arcade/spectrum.zip
 fbneo/spec128.zip|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Arcade/Arcade/spec128.zip
 fbneo/channelf.zip|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Arcade/Arcade/channelf.zip
+fbneo/coleco.zip|https://github.com/Valchrist23/Vic/raw/refs/heads/main/coleco.zip
+fbneo/skns.zip|https://github.com/Valchrist23/Vic/raw/refs/heads/main/skns.zip
+fbneo/hiscore.dat|https://github.com/Valchrist23/Vic/raw/refs/heads/main/hiscore.dat
+
+
 
 pc98/font.bmp|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/font.bmp
 pc98/font.rom|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/NEC/PC-98/font.rom
