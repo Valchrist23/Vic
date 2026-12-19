@@ -13,7 +13,7 @@
       "url": "https://archive.org/download/fbneo_1003_bestset/fbneo_1_0_0_3_best.zip/games%2Fcps1%2F3wonders.zip"
      },       
     {
-      "title": "64Street",
+      "title": "64street",
       "system": "fbneo",
       "fileName": "64street",
       "cover": "https://images.launchbox-app.com//ce8814a2-e9b2-41bc-81e2-7d69116fe3cc.png",
@@ -25,7 +25,7 @@
       "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/64street.zip"
      }, 
      {
-      "title": "Aliens VS Predator",
+      "title": "avspu",
       "system": "fbneo",
       "fileName": "avspu",
       "cover": "https://images.launchbox-app.com//bd45eec8-efb8-4db7-a9b1-45948538ad07.jpg",
@@ -37,7 +37,7 @@
       "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/avspu.zip"            
      },
     {
-      "title": "Avengers",
+      "title": "avengers",
       "system": "fbneo",
       "fileName": "avengers",
       "cover": "https://images.launchbox-app.com//838d261b-c375-473e-84c8-a0c7fb3f7aec.jpg",
@@ -61,7 +61,7 @@
       "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/baddudes.zip"            
      },
     {
-      "title": "Batman",
+      "title": "batman",
       "system": "fbneo",
       "fileName": "batman",
       "cover": "https://images.launchbox-app.com//b0920daf-cc9e-470c-ae5e-fe4814666854.jpg",
@@ -73,7 +73,7 @@
       "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/batman.zip"            
      },
     {
-      "title": "Battletoads",
+      "title": "btoads",
       "system": "fbneo",
       "fileName": "btoads",
       "cover": "https://images.launchbox-app.com//ab94b03d-af49-4169-9a22-e74b08f27762.jpg",
@@ -85,7 +85,7 @@
       "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/btoads.zip"            
      },
     {
-      "title": "Black Tiger",
+      "title": "blktiger",
       "system": "fbneo",
       "fileName": "blktiger",
       "cover": "https://images.launchbox-app.com//blktiger.png",
@@ -97,7 +97,7 @@
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/blktiger.7z"            
      },
       {
-      "title": "Bucky O Hare",
+      "title": "bucky",
       "system": "fbneo",
       "fileName": "bucky",
       "cover": "https://images.launchbox-app.com//b1fca8d8-d99b-4aad-9698-385b958c879f.jpg",
@@ -109,7 +109,7 @@
       "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/bucky.zip"            
      },
     {
-      "title": "Cabal",
+      "title": "cabal",
       "system": "fbneo",
       "fileName": "cabal",
       "cover": "https://images.launchbox-app.com//0b7f8ffc-6c0f-4585-9b97-2e12eab99a62.jpg",
@@ -121,7 +121,7 @@
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/cabal.7z"            
      },
      {
-      "title": "Cadillacs And Dinosaurs",
+      "title": "dino",
       "system": "fbneo",
       "fileName": "dino",
       "cover": "https://images.launchbox-app.com//c1025ce0-1fa0-4ca0-bae7-425ef53a5029.jpg",
@@ -133,7 +133,7 @@
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/dino.7z"            
      },
      {
-      "title": "Captain Commando CHECK",
+      "title": "captcomm",
       "system": "fbneo",
       "fileName": "captcomm",
       "cover": "https://images.launchbox-app.com//2a50c91c-6b4b-476c-b071-13adef083303.png",
@@ -145,7 +145,7 @@
       "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/captcomm.zip"            
      },
      {
-      "title": "Combatribe",
+      "title": "ctribe",
       "system": "fbneo",
       "fileName": "ctribe",
       "cover": "https://images.launchbox-app.com//5df7f276-578b-4ad3-b859-21a747c5be4d.jpg",
@@ -157,7 +157,7 @@
       "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/ctribe.zip"            
      },
      {
-      "title": "Contra",
+      "title": "contra",
       "system": "fbneo",
       "fileName": "contra",
       "cover": "https://gamesdb-images.launchbox.gg/r2_e5c52766-b1fa-4377-8209-ef3d3b256f6d.jpg",
@@ -169,7 +169,7 @@
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/contra.7z"            
      },
      {
-      "title": "Crime Fighters",
+      "title": "crimfght",
       "system": "fbneo",
       "fileName": "crimfght",
       "cover": "https://gamesdb-images.launchbox.gg/r2_a3cfe481-5b64-47d0-92ea-fb80516c9da3.jpg",
@@ -181,7 +181,7 @@
       "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/crimfght.zip"            
      },
      {
-      "title": "Blade Master",
+      "title": "crossbld",
       "system": "fbneo",
       "fileName": "crossbld",
       "cover": "https://images.launchbox-app.com//bmaster.png",
@@ -193,7 +193,7 @@
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/crossbld.7z"            
      },
      {
-      "title": "Crossed Swords",
+      "title": "crsword",
       "system": "fbneo",
       "fileName": "crsword",
       "cover": "https://images.launchbox-app.com//756a8c30-3662-4b56-8c8e-a843c3e2926a.jpg",
@@ -205,7 +205,7 @@
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/crsword.7z"            
      },
      {
-      "title": "Darkstalkers",
+      "title": "dstlk",
       "system": "fbneo",
       "fileName": "dstlk",
       "cover": "https://images.launchbox-app.com//42664cba-c4b8-418c-99ea-adcd4b48b8d8.png",
@@ -217,7 +217,7 @@
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/dstlk.7z"            
      },
      {
-      "title": "Eco Fighters",
+      "title": "ecofghtr",
       "system": "fbneo",
       "fileName": "ecofghtr",
       "cover": "https://images.launchbox-app.com//a78f6ddb-818a-4b62-9234-b27230876f7b.png",
@@ -229,7 +229,7 @@
       "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/ecofghtr.zip"            
      },
      {
-      "title": "Darius",
+      "title": "darius",
       "system": "fbneo",
       "fileName": "darius",
       "cover": "https://gamesdb-images.launchbox.gg/r2_1195a9c2-00da-438f-975c-a4fe5250e106.jpg",
@@ -241,7 +241,7 @@
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/darius.7z"            
      },
      {
-      "title": "Defender",
+      "title": "defender",
       "system": "fbneo",
       "fileName": "defender",
       "cover": "https://gamesdb-images.launchbox.gg/r2_23b7fdc0-4fcd-4d22-9d4a-a836bd106681.jpg",
@@ -253,7 +253,7 @@
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/defender.7z"            
      },
      {
-      "title": "Double Dragon",   
+      "title": "ddragonu",   
       "system": "fbneo",
       "fileName": "ddragon",
       "cover": "https://images.launchbox-app.com//14b7cc4d-a75f-4f69-9f28-6b47b1191644.jpg",
