@@ -1,7 +1,7 @@
 {
   "games":[
     {
-      "title": "3 Wonders",
+      "title": "3wonders",
       "system": "fbneo",
       "fileName": "3wonders",
       "cover": "https://images.launchbox-app.com/6ee3699a-f126-48de-9dfb-79710d7557c5.jpg",
@@ -27,7 +27,7 @@
      {
       "title": "Aliens VS Predator",
       "system": "fbneo",
-      "fileName": "avsp",
+      "fileName": "avspu",
       "cover": "https://images.launchbox-app.com//bd45eec8-efb8-4db7-a9b1-45948538ad07.jpg",
       "disc": "https://images.launchbox-app.com//e5a43329-9bae-4b50-a8aa-347d9ce92c8e.png",
       "manual": "https://gamesdb-images.launchbox.gg/r2_36f5e342-ae75-47b6-917e-e96f4bded903.png",
@@ -49,9 +49,9 @@
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/avengers.7z"            
      },
     {
-      "title": "Bad Dudes",
+      "title": "baddudes",
       "system": "fbneo",
-      "fileName": "bdudes",
+      "fileName": "baddudes",
       "cover": "https://images.launchbox-app.com//5e33ceb1-a992-4943-b0c5-8e26a59bbfe5.png",
       "disc": "https://images.launchbox-app.com/f4c16dc9-ebf4-475c-a0d0-7c384c76c26c.png",
       "manual": "https://images.launchbox-app.com//9e6350f9-dd6b-4b6a-a9c6-6b7402bf273f.jpg",
