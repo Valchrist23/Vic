@@ -816,29 +816,29 @@
     "title": "Dragon Spirit",
     "fileName": "Dragon Spirit",
     "system": "pce",
-    "cover": null,
-    "disc": null,
+    "cover": "https://images.launchbox-app.com//3210fe3d-1099-4c21-8473-b2c30a132387.png",
+    "disc": "https://images.launchbox-app.com//a55c9dbd-c9da-41f7-96bd-8d778143fe60.jpg",
     "manual": null,
-    "logo": null,
+    "logo": "https://gamesdb-images.launchbox-app.com/r2_c56c18f2-c462-49db-974c-4d0265d5a09c.png",
     "gameplay": null,
     "soundtrack": null,
     "genres": "Action",
     "released": 1988,
-    "url": null
+    "url": "https://archive.org/download/pce_20240312/PCE.zip/PCE%2FDragon%20Spirit%20%28USA%29.pce"
   },
   {
     "title": "Dragon Saber: After Story of Dragon Spirit",
     "fileName": "Dragon Saber After Story of Dragon Spirit",
     "system": "pce",
-    "cover": null,
-    "disc": null,
+    "cover": "https://images.launchbox-app.com//a52a8876-f3ff-491f-96f8-82ee3488503d.png",
+    "disc": "https://images.launchbox-app.com//2b4c7864-5ce8-4a31-967b-257986bccb5b.jpg",
     "manual": null,
-    "logo": null,
+    "logo": "https://gamesdb-images.launchbox-app.com/r2_80f17f08-e5f6-4bc6-acf7-815bc73eaa1c.png",
     "gameplay": null,
     "soundtrack": null,
     "genres": "Action",
     "released": 1991,
-    "url": null
+    "url": "https://archive.org/download/pce_20240312/PCE.zip/PCE%2FDragon%20Saber%20-%20After%20Story%20of%20Dragon%20Spirit%20%28Japan%29.pce"
   },
   {
     "title": "Darius Plus",
@@ -1110,15 +1110,15 @@
     "title": "Final Soldier",
     "fileName": "Final Soldier",
     "system": "pce",
-    "cover": null,
-    "disc": null,
+    "cover": "https://images.launchbox-app.com//112b12a1-5679-4902-a495-097b86ad722e.png",
+    "disc": "https://images.launchbox-app.com//7c19b3bb-74cc-43e9-96b5-4d8dedd00378.jpg",
     "manual": null,
-    "logo": null,
+    "logo": "https://gamesdb-images.launchbox-app.com/r2_cf6146f9-5934-4e22-b4c2-f4a5a16c6641.png",
     "gameplay": null,
     "soundtrack": null,
     "genres": "Action",
     "released": 1991,
-    "url": null
+    "url": "https://archive.org/download/pce_20240312/PCE.zip/PCE%2FFinal%20Soldier%20%28Japan%29%20%28Special%20Version%29.pce"
   },
   {
     "title": "Final Lap Twin",
@@ -2356,15 +2356,15 @@
     "title": "Ninja Gaiden",
     "fileName": "Ninja Gaiden",
     "system": "pce",
-    "cover": null,
-    "disc": null,
+    "cover": "https://images.launchbox-app.com//808f705e-0915-436a-bea5-af3cb0957f83.png",
+    "disc": "https://images.launchbox-app.com//3e32a376-ee9a-4bb2-96a3-cc25ae4b5de8.png",
     "manual": null,
-    "logo": null,
+    "logo": "https://images.launchbox-app.com//f9955cbd-0cdf-4807-b0a4-4648a0001c27.png",
     "gameplay": null,
     "soundtrack": null,
     "genres": "Action",
     "released": 1992,
-    "url": null
+    "url": "https://archive.org/download/pce_20240312/PCE.zip/PCE%2FNinja%20Ryuuken%20Den%20%28Japan%29%20%28En%2CJa%2CZh%29.pce"
   },
   {
     "title": "Nastar Warrior",
@@ -2916,15 +2916,15 @@
     "title": "Raiden",
     "fileName": "Raiden",
     "system": "pce",
-    "cover": null,
-    "disc": null,
+    "cover": "https://images.launchbox-app.com//b3d5cba7-260d-43a3-bf5c-ff51bc933493.png",
+    "disc": "https://images.launchbox-app.com//b349d8f1-7634-49e8-bad0-96ae3d5b168e.png",
     "manual": null,
-    "logo": null,
+    "logo": "https://gamesdb-images.launchbox-app.com/r2_213600ce-6fce-4263-8151-776ebbc6357b.png",
     "gameplay": null,
     "soundtrack": null,
     "genres": "Action",
     "released": 1991,
-    "url": null
+    "url": "https://archive.org/download/pce_20240312/PCE.zip/PCE%2FRaiden%20%28USA%29.pce"
   },
   {
     "title": "Rabbit Punch",
@@ -3280,15 +3280,15 @@
     "title": "Samurai-Ghost",
     "fileName": "Samurai-Ghost",
     "system": "pce",
-    "cover": null,
-    "disc": null,
+    "cover": "https://images.launchbox-app.com//84ca7b8b-0484-4e7d-a345-7ce13dbaaa5d.png",
+    "disc": "https://images.launchbox-app.com//e0a4948e-bb84-4cca-b37f-26d44330eacb.jpg",
     "manual": null,
-    "logo": null,
+    "logo": "https://gamesdb-images.launchbox-app.com/r2_7b82d7f7-d6d0-4d38-8404-51362a060079.png",
     "gameplay": null,
     "soundtrack": null,
     "genres": "Action",
     "released": 1992,
-    "url": null
+    "url": "https://archive.org/download/pce_20240312/PCE.zip/PCE%2FSamurai-Ghost%20%28USA%29.pce"
   },
   {
     "title": "Sekigahara",
