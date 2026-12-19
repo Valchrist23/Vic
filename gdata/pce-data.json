@@ -841,18 +841,18 @@
     "url": null
   },
   {
-    "title": "Darius",
+    "title": "Darius Plus",
     "fileName": "Darius",
     "system": "pce",
-    "cover": null,
-    "disc": null,
+    "cover": "https://images.launchbox-app.com//909b602d-d07e-4fc9-a668-30c300f74e00.png",
+    "disc": "https://images.launchbox-app.com//f1b9b5ae-8359-4036-b454-813ee75288bd.png",
     "manual": null,
-    "logo": null,
+    "logo": "https://images.launchbox-app.com//86d372ee-d207-4eff-9ff4-8fa5cca830df.png",
     "gameplay": null,
     "soundtrack": null,
     "genres": "Action",
     "released": 1990,
-    "url": null
+    "url": "https://archive.org/download/nec-pc-engine-supergrafx-champion-collection/NEC%20PC%20Engine%20SuperGrafx%20Champion%20Collection.zip/Darius%20Plus%20%28JP%29.pce"
   },
   {
     "title": "Don Doko Don",
@@ -914,15 +914,15 @@
     "title": "Disney's Darkwing Duck",
     "fileName": "Disney's Darkwing Duck",
     "system": "pce",
-    "cover": null,
-    "disc": null,
+    "cover": "https://images.launchbox-app.com//f16c0913-e498-47ee-b47d-7487366cd049.png",
+    "disc": "https://images.launchbox-app.com//1f57874b-6d8e-4d1b-871a-46a7c6363a63.jpg",
     "manual": null,
-    "logo": null,
+    "logo": "https://images.launchbox-app.com//6c8a8080-e0d3-4728-98c7-beeab134d8fc.png",
     "gameplay": null,
     "soundtrack": null,
     "genres": "Action",
     "released": 1992,
-    "url": null
+    "url": "https://archive.org/download/pce_20240312/PCE.zip/PCE%2FDarkwing%20Duck%20%28USA%29.pce"
   },
   {
     "title": "Deep Blue",
@@ -956,15 +956,15 @@
     "title": "Darius Alpha",
     "fileName": "Darius Alpha",
     "system": "pce",
-    "cover": null,
-    "disc": null,
+    "cover": "https://images.launchbox-app.com//e1d24e96-f0b9-465e-8ec4-d38b4e4dec64.png",
+    "disc": "https://images.launchbox-app.com//1ef78f58-7e78-49a8-92c4-0475b93598bc.jpg",
     "manual": null,
-    "logo": null,
+    "logo": "https://images.launchbox-app.com//7123a7c3-d698-402a-b316-c0bed386e177.png",
     "gameplay": null,
     "soundtrack": null,
     "genres": "Action",
     "released": 1990,
-    "url": null
+    "url": "https://archive.org/download/nec-pc-engine-supergrafx-champion-collection/NEC%20PC%20Engine%20SuperGrafx%20Champion%20Collection.zip/Darius%20Alpha%20%28JP%29.pce"
   },
   {
     "title": "Digital Champ: Battle Boxing",
@@ -1390,15 +1390,15 @@
     "title": "Gradius",
     "fileName": "Gradius",
     "system": "pce",
-    "cover": null,
-    "disc": null,
+    "cover": "https://images.launchbox-app.com//0d3ada4b-4ffc-48d1-ae8e-f00b54949f73.png",
+    "disc": "https://images.launchbox-app.com//80096bfd-843f-4d71-a0cb-d40168d082d4.png",
     "manual": null,
-    "logo": null,
+    "logo": "https://images.launchbox-app.com//9fd909a4-fc27-4e8a-a64f-96cb6b06eaf6.png",
     "gameplay": null,
     "soundtrack": null,
     "genres": "Action",
     "released": 1991,
-    "url": null
+    "url": "https://archive.org/download/pce_20240312/PCE.zip/PCE%2FGradius%20%28Japan%29.pce"
   },
   {
     "title": "Gomola Speed",
