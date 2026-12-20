@@ -61,6 +61,42 @@
       "url": "https://archive.org/download/psx-chd-roms-b/Bloody%20Roar%20II%20%28USA%29.chd"
     },
     {
+      "title": "Castlevania - Symphony of the Night",
+      "system": "ps1",
+      "fileName": "Castlevania - Symphony of the Night (USA).chd",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_f4942e4a-3026-4836-8cc2-8737ece28742.png",
+      "disc": "https://images.launchbox-app.com/d0c807f4-734d-40c4-8636-b1250b882eb2.png",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Castlevania%20-%20Symphony%20of%20the%20Night%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//e0111472-3f37-441e-b925-3ca1dbce6e4a.png",
+      "gameplay": "https://www.youtube.com/watch?v=Vke_g3-jgWU",   
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevaniasotn.m3u",
+      "url": "https://archive.org/download/psx-chd-roms-c/Castlevania%20-%20Symphony%20of%20the%20Night%20%28USA%29.chd"
+    },
+    {
+      "title": "Castlevania - Symphony of the Night Ultimate",
+      "system": "ps1",
+      "fileName": "Castlevania - Symphony of the Night (USA).chd",
+      "cover": "https://images.launchbox-app.com//52066f45-52a0-4920-a636-63e15e942678.png",
+      "disc": "https://images.launchbox-app.com/d0c807f4-734d-40c4-8636-b1250b882eb2.png",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Castlevania%20-%20Symphony%20of%20the%20Night%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//f0345e32-e3e7-476d-a7f9-04897407e1d1.png",
+      "gameplay": "https://www.youtube.com/watch?v=Vke_g3-jgWU",
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevaniasotn.m3u",
+      "url": "https://archive.org/download/arclau/CasSOTN%28Ultv1.5%29%20.chd"
+    },
+    {
+      "title": "Castlevania Chronicles",
+      "system": "ps1",
+      "fileName": "Castlevania Chronicles (USA).chd",
+      "cover": "https://images.launchbox-app.com//11438936-1666-482d-8b0f-6b2cefd8bc6d.png",
+      "disc": "https://images.launchbox-app.com//c2d581b9-2cb8-4177-a88c-cbb80473a53e.png",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Castlevania%20Chronicles%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//eaae2192-9d6f-450a-9bc8-4ebe48974890.png",
+      "gameplay": "https://www.youtube.com/watch?v=8lxIHuvGOBw",
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1castlevaniachronicles.m3u",
+      "url": "https://archive.org/download/psx-chd-roms-c/Castlevania%20Chronicles%20%28USA%29.chd"
+    },
+    {
       "title": "Chrono Cross",
       "system": "ps1", 
       "fileName": "Chrono Cross",
@@ -251,30 +287,6 @@
       "gameplay": "https://www.youtube.com/watch?v=2qJKRdJHnJU",
       "soundtrack": null,
       "url": ""
-    },
-    {
-      "title": "Castlevania - Symphony of the Night",
-      "system": "ps1",
-      "fileName": "Castlevania - Symphony of the Night (USA).chd",
-      "cover": "https://images.launchbox-app.com/52066f45-52a0-4920-a636-63e15e942678.png",
-      "disc": "https://images.launchbox-app.com/d0c807f4-734d-40c4-8636-b1250b882eb2.png",
-      "manual": "https://archive.org/download/SonyPlaystationManuals/Castlevania%20-%20Symphony%20of%20the%20Night%20%28USA%29.pdf",
-      "logo": "https://images.launchbox-app.com/e0111472-3f37-441e-b925-3ca1dbce6e4a.png",
-      "gameplay": "https://www.youtube.com/watch?v=Vke_g3-jgWU",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevaniasotn.m3u",
-      "url": "https://archive.org/download/psx-chd-roms-c/Castlevania%20-%20Symphony%20of%20the%20Night%20%28USA%29.chd"
-    },
-    {
-      "title": "Castlevania Chronicles",
-      "system": "ps1",
-      "fileName": "Castlevania Chronicles (USA).chd",
-      "cover": "https://images.launchbox-app.com//11438936-1666-482d-8b0f-6b2cefd8bc6d.png",
-      "disc": "https://images.launchbox-app.com//c2d581b9-2cb8-4177-a88c-cbb80473a53e.png",
-      "manual": "https://archive.org/download/SonyPlaystationManuals/Castlevania%20Chronicles%20%28USA%29.pdf",
-      "logo": "https://images.launchbox-app.com//eaae2192-9d6f-450a-9bc8-4ebe48974890.png",
-      "gameplay": "https://www.youtube.com/watch?v=8lxIHuvGOBw",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1castlevaniachronicles.m3u",
-      "url": "https://archive.org/download/psx-chd-roms-c/Castlevania%20Chronicles%20%28USA%29.chd"
     },
     {
       "title": "Metal Gear Solid",
