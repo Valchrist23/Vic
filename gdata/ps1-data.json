@@ -348,6 +348,42 @@
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1silenthill.m3u",
       "url": "https://archive.org/download/chd_psx/CHD-PSX-USA/Silent%20Hill%20%28USA%29.chd"
      },
+    {
+      "title": "Spyro The Dragon",         
+      "system": "ps1",
+      "fileName": "Spyro The Dragon (USA).chd",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_31086b26-330d-4876-8788-4e4db24c280d.png",
+      "disc": "https://images.launchbox-app.com//144cf23a-1a90-4f85-9043-ab55f28544c9.png",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Silent%20Hill%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//c39142a1-656c-45be-af6c-04235146d4c6.png",
+      "gameplay": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1silenthill.m3u",
+      "url": "https://archive.org/download/ps1-rip-chd-ck/Spyro%20the%20Dragon%201.chd"
+     },
+    {
+      "title": "Spyro 2 Riptos Rage",         
+      "system": "ps1",
+      "fileName": "Spyro (USA).chd",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_aae68b6c-b15a-4ec9-9c56-0412720fcc23.png",
+      "disc": "https://images.launchbox-app.com//c536a775-51cc-4222-8775-913cbf0a1877.png",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Silent%20Hill%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//f46299b3-550c-458f-a878-0eb9795b1fa1.png",
+      "gameplay": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1silenthill.m3u",
+      "url": "https://archive.org/download/ps1-rip-chd-ck/Spyro%20the%20Dragon%202%20-%20Riptos%20Rage.chd"
+     },
+    {
+      "title": "Spyro 3 Year Of The Dragon",         
+      "system": "ps1",
+      "fileName": "Spyro 3 Year Of The Dragon (USA).chd",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_998f1e14-604f-485c-9903-847007bdd6fb.png",
+      "disc": "https://images.launchbox-app.com//ae94386c-9cb2-4ab4-9b72-9ea4e60975df.png",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Silent%20Hill%20%28USA%29.pdf",
+      "logo": "https://gamesdb-images.launchbox-app.com/r2_70303c01-8ab4-442f-aec6-d49dde8c0783.png",
+      "gameplay": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1silenthill.m3u",
+      "url": "https://archive.org/download/ps1-rip-chd-ck/Spyro%20the%20Dragon%203%20-%20Year%20of%20the%20Dragon.chd"
+     },
      {
       "title": "Street Fighter Alpha 3",         
       "system": "ps1",
