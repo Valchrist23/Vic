@@ -8,9 +8,9 @@
       "disc": "https://images.launchbox-app.com//21e22717-1731-47a7-a778-5ff3ed619975.png",
       "manual": "https://archive.org/download/akumajou-dracula-rondo-of-blood-manual/Akumajou%20Dracula%20-%20Rondo%20of%20Blood.pdf",
       "logo": "https://images.launchbox-app.com//17daff93-83d8-4ec7-a021-191801868549.png",
-      "gameplay": null,
+      "gameplay": null, 
       "soundtrack": null,
-      "url": "https://archive.org/download/GameboyAdvanceRomCollectionByGhostware/Castlevania%20-%20Circle%20of%20the%20Moon.zip"
+      "url": "https://archive.org/download/GameboyAdvanceRomCollectionByGhostware/Castlevania%20-%20Circle%20of%20the%20Moon.zip/Castlevania%20-%20Circle%20of%20the%20Moon%20%28U%29%20%5B%21%5D.gba"
     },
     {
       "title": "Castlevania - Aria of Sorrow",
@@ -22,7 +22,7 @@
       "logo": "https://images.launchbox-app.com//9e11fc8f-6df7-4ceb-ac9d-f09c20ffca98.png",
       "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevaniarondoofbloodpcengine.m3u",
-      "url": "https://archive.org/download/GameboyAdvanceRomCollectionByGhostware/Castlevania%20-%20Aria%20of%20Sorrow.zip"
+      "url": "https://archive.org/download/GameboyAdvanceRomCollectionByGhostware/Castlevania%20-%20Aria%20of%20Sorrow.zip/Castlevania%20-%20Aria%20of%20Sorrow%20%28U%29%20%5B%21%5D.gba"
      }, 
      {
       "title": "Castlevania - Harmony of Dissonance",
@@ -46,7 +46,7 @@
       "logo": "https://images.launchbox-app.com//4a09c230-dfb2-4e83-a688-cbd016392aa9.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/GameboyAdvanceRomCollectionByGhostware/Double%20Dragon%20Advance.zip"
+      "url": "https://archive.org/download/GameboyAdvanceRomCollectionByGhostware/Double%20Dragon%20Advance.zip/Double%20Dragon%20Advance%20%28U%29.gba"
      }, 
      {
       "title": "F-Zero Maximmum Velocity",
@@ -58,7 +58,7 @@
       "logo": "https://images.launchbox-app.com//c192fea2-b821-4430-9f1f-427aaa056d00.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/GameboyAdvanceRomCollectionByGhostware/F-Zero%20-%20Maximum%20Velocity.zip"
+      "url": "https://archive.org/download/GameboyAdvanceRomCollectionByGhostware/F-Zero%20-%20Maximum%20Velocity.zip/F-Zero%20-%20Maximum%20Velocity%20%28UE%29%20%5B%21%5D.gba"
      },
     {
       "title": "Gradius Galaxies",
@@ -70,7 +70,7 @@
       "logo": "https://images.launchbox-app.com//04b64e72-7f8c-4aca-a48b-c95880cb7a66.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/GameboyAdvanceRomCollectionByGhostware/Gradius%20Galaxies.zip"
+      "url": "https://archive.org/download/GameboyAdvanceRomCollectionByGhostware/Gradius%20Galaxies.zip/Gradius%20Galaxies%20%28U%29%20%5B%21%5D.gba"
      }    
 ]
 }
