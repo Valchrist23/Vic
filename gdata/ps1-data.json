@@ -126,7 +126,7 @@
       "fileName": "Clock Tower II - The Struggle Within (USA).chd",
       "cover": "https://images.launchbox-app.com//4759cdcf-e894-4b54-8450-f5e31973126c.png",
       "disc": "https://images.launchbox-app.com//ff0e92c1-b1ef-4543-a5e6-7e121a0b3891.png",
-      "manual": "https://archive.org/download/SonyPlaystationManuals/Dino%20Crisis%202%20%28USA%29.pdf",
+      "manual": "https://archive.org/download/clock-tower-2-playstation-manual/Clock%20Tower%202%20%20Cover_text.pdf",
       "logo": "https://images.launchbox-app.com//84ea8e90-5740-4f73-9d88-05e9fe6c83f9.png",
       "gameplay": null,
       "soundtrack": null,
@@ -138,7 +138,7 @@
       "fileName": "Cool Boarders 3 (USA).chd",
       "cover": "https://images.launchbox-app.com//1f00ea4f-aef1-42e6-ad69-6cc943ea101a.png",
       "disc": "https://images.launchbox-app.com//48f69b5c-afcd-4425-a379-aa51302e425f.png",
-      "manual": "https://archive.org/download/SonyPlaystationManuals/Dino%20Crisis%202%20%28USA%29.pdf",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Cool%20Boarders%203%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com//2e85f002-3302-47e8-860c-1b88d111438f.png",
       "gameplay": null,
       "soundtrack": null,
@@ -366,7 +366,7 @@
       "fileName": "Spyro The Dragon (USA).chd",
       "cover": "https://gamesdb-images.launchbox-app.com/r2_31086b26-330d-4876-8788-4e4db24c280d.png",
       "disc": "https://images.launchbox-app.com//144cf23a-1a90-4f85-9043-ab55f28544c9.png",
-      "manual": "https://archive.org/download/SonyPlaystationManuals/Silent%20Hill%20%28USA%29.pdf",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Spyro%20the%20Dragon%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com//c39142a1-656c-45be-af6c-04235146d4c6.png",
       "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1silenthill.m3u",
@@ -390,7 +390,7 @@
       "fileName": "Spyro 3 Year Of The Dragon (USA).chd",
       "cover": "https://gamesdb-images.launchbox-app.com/r2_998f1e14-604f-485c-9903-847007bdd6fb.png",
       "disc": "https://images.launchbox-app.com//ae94386c-9cb2-4ab4-9b72-9ea4e60975df.png",
-      "manual": "https://archive.org/download/SonyPlaystationManuals/Silent%20Hill%20%28USA%29.pdf",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Spyro%20-%20Year%20of%20the%20Dragon%20%28USA%29.pdf",
       "logo": "https://gamesdb-images.launchbox-app.com/r2_70303c01-8ab4-442f-aec6-d49dde8c0783.png",
       "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1silenthill.m3u",
@@ -407,6 +407,18 @@
       "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps1streetfighteralpha3.m3u",
       "url": "https://archive.org/download/psx-chd-roms-s/Street%20Fighter%20Alpha%203%20%28USA%29.chd"
+     },
+    {
+      "title": "Vampire Hunter D",         
+      "system": "ps1",
+      "fileName": "Vampire Hunter D.chd",
+      "cover": "https://images.launchbox-app.com//eff7339d-4033-4d8d-8b8d-d4f26233667a.png",
+      "disc": "https://gamesdb-images.launchbox-app.com/r2_d1c5644d-8712-40a5-b14e-a811290bf74b.png",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Vampire%20Hunter%20D%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//cde5e724-f1c0-4beb-be89-617054dcfa45.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/ps1-rip-chd-ck/Vampire%20Hunter%20D.chd"
      }
     
 ]
