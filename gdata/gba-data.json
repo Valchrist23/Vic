@@ -33,7 +33,7 @@
       "manual": "https://archive.org/download/NintendoGameBoyAdvanceManuals/Castlevania%20-%20Harmony%20of%20Dissonance%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com//d1ca0ac6-a4ba-48cb-b3d5-eab0f878b89c.png",
       "gameplay": "https://www.youtube.com/watch?v=Fp_w7h9vew4",
-      "soundtrack": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/refs/heads/main/gamesoundtracks/gbacastlevaniaharmonyofdissonance.m3u",
       "url": "https://archive.org/download/demons-of-asteborg-usa/Castlevania%20-%20Harmony%20of%20Dissonance%20%28USA%29.gba"
      }, 
     {
