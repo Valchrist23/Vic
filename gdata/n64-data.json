@@ -9,7 +9,7 @@
       "manual": "https://archive.org/download/Nintendo64Manuals_201812/Castlevania%20-%20Legacy%20of%20Darkness%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com//327edcac-ff85-4a8f-b7d9-d4f117688762.png",
       "gameplay": "https://www.youtube.com/watch?v=TjUMNVDOzNE",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevanialegacyofdarkness.m3u",
+      "soundtrack": null,
       "url": "https://archive.org/download/resident-evil-2-usa-rev-a/Castlevania%20-%20Legacy%20of%20Darkness%20%28USA%29.zip"
     },
     {
@@ -22,7 +22,7 @@
       "logo": "https://images.launchbox-app.com//915929f3-3af0-4441-a45d-8a061f0a8a38.png",
       "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/fzero-x.m3u",
-      "url": null
+      "url": "https://archive.org/download/N64ROMsPACK/F-Zero%20X%20%28U%29%20%5B%21%5D.z64"
     },
     {
       "title": "Super Smash Bros.",
