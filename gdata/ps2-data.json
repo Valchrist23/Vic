@@ -1538,7 +1538,7 @@
     "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps2castlevanialamentofinnocence.m3u",
     "genres": "Action",
     "released": 2003,
-    "url": null 
+    "url": "https://archive.org/download/ps2chd/Castlevania%20-%20Lament%20of%20Innocence%20.chd" 
   },
   {
     "title": "Castlevania - Curse of Darkness",
@@ -1548,11 +1548,11 @@
     "disc": "https://gamesdb-images.launchbox-app.com/r2_668863d0-9fdb-46a9-8db1-cf3fbb589f4f.png",
     "manual": "https://archive.org/download/kirklands-manual-labor-sony-playstation-2-usa-4k-version/Castlevania-%20Lament%20of%20Innocence%20%28USA%29.pdf",
     "logo": "https://images.launchbox-app.com//68280c8d-f717-42c1-a585-1c27d964190c.png",
-    "gameplay": null,
+    "gameplay": "https://www.youtube.com/embed/-0KP5Fvy44c",
     "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/ps2castlevaniacurseofdarkness.m3u",
     "genres": "Action",
     "released": 2005,
-    "url": null   
+    "url": "https://archive.org/download/ps2chd/Castlevania%20-%20Curse%20of%20Darkness%20.chd"   
   },
   {
     "title": "Chessmaster",
@@ -1721,20 +1721,6 @@
     "genres": "Action",
     "released": 2004,
     "url": null
-  },
-  {
-    "title": "Castlevania: Curse of Darkness",
-    "fileName": "Castlevania - Curse of Darkness .chd",
-    "system": "ps2",
-    "cover": "https://images.launchbox-app.com/75c222ad-1040-4d0b-a878-5908ec5790f6.png",
-    "disc": "https://images.launchbox-app.com/cda546d6-b68c-493c-98e1-ca4491d88d41.png",
-    "manual": "https://archive.org/download/kirklands-manual-labor-sony-playstation-2-usa-4k-version/Castlevania-%20Curse%20of%20Darkness%20%28USA%29.pdf",
-    "logo": "https://images.launchbox-app.com/68280c8d-f717-42c1-a585-1c27d964190c.png",
-    "gameplay": "https://www.youtube.com/embed/-0KP5Fvy44c",
-    "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevaniacurseofdarkness.m3u",
-    "genres": "Action, Role-playing (RPG)",
-    "released": 2005,
-    "url": "https://archive.org/download/ps2chd/Castlevania%20-%20Curse%20of%20Darkness%20.chd"
   },
   {
     "title": "Crash of the Titans",
