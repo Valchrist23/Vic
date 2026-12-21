@@ -1,0 +1,28 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Opening title
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/01%20BGM%20%2301.mp3
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Stage 1
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/02%20BGM%20%2302.mp3
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Stage 2
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/03%20BGM%20%2303.mp3
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Stage 3
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/04%20BGM%20%2304.mp3
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Stage 4
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/05%20BGM%20%2305.mp3
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Stage 5
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/06%20BGM%20%2306.mp3
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Stage 6
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/07%20BGM%20%2307.mp3
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Stage 7
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/08%20BGM%20%2308.mp3
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Boss Battle
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/09%20BGM%20%2309.mp3
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Cutscenes
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/10%20BGM%20%2310.mp3
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Final Battle
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/11%20BGM%20%2311.mp3
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Ending
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/12%20BGM%20%2312.mp3
+#EXTINF:-1 tvg-logo="https://gamesdb-images.launchbox-app.com/r2_34456f77-c856-4083-9bde-fa3a58f2d79d.png" group-title="Music",Stage Clear
+https://fi.zophar.net/soundfiles/gameboy-advance-gsf/double-dragon-advance/13%20Jingle%20%2301.mp3
