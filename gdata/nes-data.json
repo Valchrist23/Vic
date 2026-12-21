@@ -274,7 +274,7 @@
       "manual": "https://archive.org/download/NESManuals/Darkman%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com//71b56d90-339e-4ed5-959a-411eff7ab059.png",
       "gameplay": "https://www.youtube.com/watch?v=-25k6-iNnFA",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/darkmannes.m3u",
+      "soundtrack": null,
       "url": "https://archive.org/download/famicomnes-games/DARKMAN.zip"
     },
     {
@@ -406,7 +406,7 @@
       "manual": "https://archive.org/download/NESManuals/Frankenstein%20-%20The%20Monster%20Returns%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com//d11d2a0e-28e2-4a13-b962-4189b9ede20d.png",
       "gameplay": "https://www.youtube.com/watch?v=Uee62-AjzTU",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/frankensteinthemonsterreturnsnes.m3u",
+      "soundtrack": null,
       "url": "https://archive.org/download/demons-of-asteborg-usa/Frankenstein%20-%20The%20Monster%20Returns%20%28USA%29.zip"
     },
     {   
@@ -418,7 +418,7 @@
       "manual": "https://archive.org/download/NESManuals/Friday%20the%2013th%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com//0213078b-8ec6-49c5-95ce-8b1b89bb8f87.png",
       "gameplay": "https://www.youtube.com/watch?v=Dhg4Pl1X39U",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/fridaythe13thnes.m3u",
+      "soundtrack": null,
       "url": "https://archive.org/download/famicomnes-games/Friday.The.13.zip"
     },
     {
