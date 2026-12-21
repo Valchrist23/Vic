@@ -48,6 +48,18 @@
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/refs/heads/main/gamesoundtracks/gbadoubledragonadvance.m3u",
       "url": "https://archive.org/download/GameboyAdvanceRomCollectionByGhostware/Double%20Dragon%20Advance.zip"
      }, 
+    {
+      "title": "Final Fight One",  
+      "system": "gba",
+      "fileName": "Final Fight One (USA).zip",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_4fbb4277-af10-4e0a-840a-13cfcb3c35bb.png",
+      "disc": "https://gamesdb-images.launchbox-app.com/r2_203ef276-211b-4994-b0fc-3267ab426e06.png",
+      "manual": "https://archive.org/download/manual-game-boy-advance-golden-sun-en-de-fr-es-it/Manual_GameBoyAdvance_FZeroMaximumVelocity_EN_DE_FR_ES_IT.pdf",
+      "logo": "https://images.launchbox-app.com//884f3c43-bd41-49f9-a202-f2b9d5db4d17.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/GameBoyAdvanceTOSEC/Final%20Fight%20One%20%28USA%29.zip"
+     },
      {
       "title": "F-Zero Maximmum Velocity",
       "system": "gba",
