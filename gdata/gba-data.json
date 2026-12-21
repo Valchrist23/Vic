@@ -9,7 +9,7 @@
       "manual": "https://archive.org/download/NintendoGameBoyAdvanceManuals/Castlevania%20-%20Circle%20of%20the%20Moon%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com//17daff93-83d8-4ec7-a021-191801868549.png",
       "gameplay": null, 
-      "soundtrack": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/gbacastlevaniacircleofthemoon.m3u",
       "url": "https://archive.org/download/GameboyAdvanceRomCollectionByGhostware/Castlevania%20-%20Circle%20of%20the%20Moon.zip"
     },
     {
