@@ -13,6 +13,18 @@
       "url": "https://archive.org/download/N64ROMsPACK/007%20-%20GoldenEye.v64"
     },
     {  
+      "title": "Castlevania Rondo Of Blood",  
+      "system": "n64",
+      "fileName": "Castlevania Legacy Of Darkness.zip",
+      "cover": "https://ia800106.us.archive.org/24/items/rondo-64-en/Castlevania%20Rondo%20Of%20Blood/Castlevania-Rondo-of-Blood-N64-Centered.png",
+      "disc": "https://images.launchbox-app.com//4b990d9b-65ab-4374-bd23-6dc7686bb157.png",
+      "manual": "https://archive.org/download/akumajou-dracula-rondo-of-blood-manual/Akumajou%20Dracula%20-%20Rondo%20of%20Blood.pdf",
+      "logo": "https://images.launchbox-app.com/aa96206f-a024-424d-b25f-144e78c7d276.png",
+      "gameplay": "https://www.youtube.com/watch?v=TjUMNVDOzNE",
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevaniarondoofbloodpcengine.m3u",
+      "url": "https://archive.org/download/rondo-64-en/Castlevania%20Rondo%20Of%20Blood/Rondo64_EN.z64"
+    },
+    {  
       "title": "Castlevania Legacy Of Darkness",
       "system": "n64",
       "fileName": "Castlevania Legacy Of Darkness.zip",
