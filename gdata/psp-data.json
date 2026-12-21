@@ -1588,10 +1588,10 @@
       "title": "Dante's Inferno",
       "system": "psp",
       "fileName": "Dante's Inferno.zip",
-      "cover": null,
-      "disc": null,
+      "cover": "https://images.launchbox-app.com//9a2c41ed-6095-43fa-befc-b31c432d962f.png",
+      "disc": "https://images.launchbox-app.com//7eb993bf-e495-41c4-bed8-0e56e78f5658.png",
       "manual": null,
-      "logo": null,
+      "logo": "https://gamesdb-images.launchbox-app.com/r2_0f61e6d4-dbcb-4a96-9248-dcc8b8a8afe0.png",
       "gameplay": null,
       "soundtrack": null,
       "url": "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Dante%27s%20Inferno%20%28USA%29.chd"
