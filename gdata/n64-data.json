@@ -1,6 +1,18 @@
 {
   "games": [
-    {
+    {   
+      "title": "007 Golden Eye",
+      "system": "n64",
+      "fileName": "007 Golden Eye.v64",
+      "cover": "https://images.launchbox-app.com//d4bf18af-b0d3-413a-878d-0731af684fe1.png",
+      "disc": "https://images.launchbox-app.com//8a4e0832-fba1-4ecd-ac37-4f0841af8dd6.png",
+      "manual": "https://archive.org/download/Nintendo64Manuals_201812/Castlevania%20-%20Legacy%20of%20Darkness%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//255082b4-9f91-431b-9de3-0dc392928fcb.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/N64ROMsPACK/007%20-%20GoldenEye.v64"
+    },
+    {  
       "title": "Castlevania Legacy Of Darkness",
       "system": "n64",
       "fileName": "Castlevania Legacy Of Darkness.zip",
