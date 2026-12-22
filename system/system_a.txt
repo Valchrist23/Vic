@@ -63,6 +63,10 @@ ps2/Play%20Station%202%20Bios.zip|https://archive.org/download/PlayStation2Bios/
 
 psp/ppge_atlas.zim|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Sony/PlayStation%20Portable/ppge_atlas.zim
 
+psvita/firmware.pup|https://archive.org/download/firmware_20261222/firmware.pup
+psvita/preinst.pup|https://archive.org/download/firmware_20261222/preinst.pup
+psvita/font.pup|https://archive.org/download/firmware_20261222/font.pup
+
 genesis/areplay.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Sega/Mega%20Drive/areplay.bin
 genesis/bios_MD.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Sega/Mega%20Drive/.variants/bios_MD.bin.45e29890
 genesis/ggenie.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Sega/Mega%20Drive/ggenie.bin
