@@ -61,6 +61,18 @@
       "url": "https://archive.org/download/famicomnes-games/BADDUDES.zip"
     },
     {
+      "title": "Bad Dudes Twice as Bad",
+      "system": "nes",
+      "fileName": "BAd Dudes Twice as Bad.nes",
+      "cover": "https://images.launchbox-app.com//68d3f8c1-d99d-463f-ba2b-cd16d7db512c.png",
+      "disc": "https://images.launchbox-app.com//c91fe103-bc20-4edd-89c0-b76f8ad4b3d7.png",
+      "manual": "https://archive.org/download/NESManuals/Bad%20Dudes%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//758790c5-50c2-4a2e-95a5-9b11911074cb.png",
+      "gameplay": "https://www.youtube.com/watch?v=WDDkVdZhlak&t=38s",
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/baddudesnes.m3u",
+      "url": "https://archive.org/download/firmware_20261222/Bad%20Dudes%20-%20Twice%20as%20Bad%20%28Hack%20v1.1%29.nes"
+    },
+    {
       "title": "Batman - The Video Game",
       "system": "nes", 
       "fileName": "Batman - The Video Game (USA).zip",
@@ -132,7 +144,6 @@
       "soundtrack": null,
       "url": "https://archive.org/download/demons-of-asteborg-usa/Blaster-Master%20%28Wastelands%29.zip"
     },
-    
     {    
       "title": "Bionic Commando",
       "system": "nes",
@@ -228,6 +239,18 @@
       "gameplay": "https://www.youtube.com/watch?v=G3ShxdTJ0Gw",
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevania3draculascurse.m3u",
       "url": "https://archive.org/download/famicomnes-games/Castlevania3-Draculas.Curse.zip"
+    },
+    {
+      "title": "Castlevania III - Dracula's Curse Heroes", 
+      "system": "nes",
+      "fileName": "Castlevania III - Dracula's Curse All Heroes in Party.zip",
+      "cover": "https://images.launchbox-app.com//72cf8f65-61c9-42e5-9a2d-d7c55f74272f.jpg",
+      "disc": "https://images.launchbox-app.com//8879fd11-a50a-407a-894c-fbc899c9d15f.png",
+      "manual": "https://archive.org/download/NESManuals/Castlevania%20III%20-%20Dracula%27s%20Curse%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//f5028069-0e6d-43dd-8157-ca039a21717c.png",
+      "gameplay": "https://www.youtube.com/watch?v=G3ShxdTJ0Gw",
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevania3draculascurse.m3u",
+      "url": "https://archive.org/download/firmware_20261222/Castlevania%20III%20-%20All%20Heroes%20in%20Party%20-%20Together%20-%20English%20Pack.nes"
     },
     {
       "title": "Contra",
