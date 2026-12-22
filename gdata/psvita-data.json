@@ -13,6 +13,18 @@
       "url": "https://archive.org/download/sony-playstation-vita-usa-full-set-nonpdrm-format/Curse%20of%20the%20Moon%20%5BPCSE01262%5D%20%5BUSA%5D%20%5BNoNpDRM%5D.zip"
     }, 
     {   
+      "title": "CupHead",
+      "system": "psvita",
+      "fileName": "Cuphead.vpk",
+      "cover": "https://images.launchbox-app.com//ea46341a-fda5-467a-8b1d-03768fea3639.jpgg",
+      "disc": "https://images.launchbox-app.com//fc06bc3b-289e-4ab1-ba8d-096b5977ce8f.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//46dd34f0-720a-4445-9ad0-8810037df3cd.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/psvita-homebrew-collection-1-14-2024/PSVita/Homebrew/Games/Cuphead.vpk"
+    }, 
+    {   
       "title": "The Curse of Issyos",
       "system": "psvita",
       "fileName": "The Curse of Issyos.vpk",
