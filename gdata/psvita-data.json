@@ -1,1 +1,16 @@
-
+{
+  "games": [
+    {   
+      "title": "The Curse of Issyos",
+      "system": "psvita",
+      "fileName": "The Curse of Issyos.vpk",
+      "cover": "https://images.launchbox-app.com//e4ed3ddd-0ac9-4ba1-b826-7db2365b1058.png",
+      "disc": "https://images.launchbox-app.com//dfd59fe0-c05a-4b16-b44e-25449bee592a.png",
+      "manual": "https://archive.org/download/Nintendo64Manuals_201812/Castlevania%20-%20Legacy%20of%20Darkness%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//f817cd1a-d2a6-4103-95b2-ad102fe59414.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/arclau/Curse%20of%20Issyos.vpk"
+    } 
+]
+} 
