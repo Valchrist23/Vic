@@ -1,12 +1,24 @@
 {
   "games": [
     {   
+      "title": "Bloodstained Curse Of The Moon", 
+      "system": "psvita",
+      "fileName": "Curse Of The Moon.zip",
+      "cover": "https://images.launchbox-app.com//6e0a5c06-cdee-496a-8785-3bf7eabc8e1f.png",
+      "disc": "https://images.launchbox-app.com//fc06bc3b-289e-4ab1-ba8d-096b5977ce8f.png",
+      "manual": "https://archive.org/download/Nintendo64Manuals_201812/Castlevania%20-%20Legacy%20of%20Darkness%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//0ca3f309-df36-4869-a033-9da1ac4cd505.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/sony-playstation-vita-usa-full-set-nonpdrm-format/Curse%20of%20the%20Moon%20%5BPCSE01262%5D%20%5BUSA%5D%20%5BNoNpDRM%5D.zip"
+    }, 
+    {   
       "title": "The Curse of Issyos",
       "system": "psvita",
       "fileName": "The Curse of Issyos.vpk",
       "cover": "https://images.launchbox-app.com//e4ed3ddd-0ac9-4ba1-b826-7db2365b1058.png",
       "disc": "https://images.launchbox-app.com//dfd59fe0-c05a-4b16-b44e-25449bee592a.png",
-      "manual": "https://archive.org/download/Nintendo64Manuals_201812/Castlevania%20-%20Legacy%20of%20Darkness%20%28USA%29.pdf",
+      "manual": null,
       "logo": "https://images.launchbox-app.com//f817cd1a-d2a6-4103-95b2-ad102fe59414.png",
       "gameplay": null,
       "soundtrack": null,
