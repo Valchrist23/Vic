@@ -13,6 +13,19 @@
       "url": "https://archive.org/download/efgamecubeusa/Game%20Cube%20USA/Resident%20Evil%20Zero%20%28Disc%201%29%28USA%29.iso"
     },
     {
+      "title": "Castlevania Adventure Rebirth",
+      "system": "gamecube",
+      "fileName": "Castlevania Adventure Rebirth.wad",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_9f2d38e3-3fdc-457e-9766-1fa01e67990a.png",
+      "disc": "https://gamesdb-images.launchbox-app.com/r2_4b75122b-759a-446b-a48f-d9b8cf40a057.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//aacb3785-8e3f-47b2-a7e9-6fb2b8b010b0.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/bstain-cot-m/CastTAdReBOST%20Restored.wad"
+    },
+    
+    {
       "title": "Legend of Zelda, The - Twilight Princess",
       "system": "gamecube",
       "fileName": "Legend of Zelda, The - Twilight Princess (USA).iso",
