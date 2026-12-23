@@ -720,6 +720,18 @@
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/nesrobocop.m3u",
       "url": "https://archive.org/download/famicomnes-games/Robocop%28J%29.zip"
     },
+    {
+      "title": "Robocop 3",
+      "system": "nes",
+      "fileName": "Robocop 3.zip",
+      "cover": "https://images.launchbox-app.com//bd346915-971c-43b2-99ad-be7d29ccb487.png",
+      "disc": "https://images.launchbox-app.com//3449e78d-ce2e-40f1-9156-741b5a62ebab.png",
+      "manual": "https://archive.org/download/NESManuals/Rocketeer%2C%20The%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//805f71ac-b06a-4316-9383-1a2b1e2838ab.png",
+      "gameplay": "https://www.youtube.com/watch?v=38xyigaHSmw",
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/nesrobocop.m3u",
+      "url": "https://archive.org/download/bstain-cot-m/RCop3Redone%20%28v1.0%29.zip"
+    },
     {  
       "title": "Shadowgate",
       "system": "nes",
