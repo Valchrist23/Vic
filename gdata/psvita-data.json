@@ -13,6 +13,18 @@
       "url": "https://ia800503.us.archive.org/6/items/sony_playstation_vita_nonpdrm/Bloodstained%20-%20Curse%20of%20the%20Moon%20%28USA%29.zip"
     }, 
     {   
+      "title": "Chip n' Dale Remastered", 
+      "system": "psvita",
+      "fileName": "Chip n' Dale Remastered.vpk",
+      "cover": "https://images.launchbox-app.com//6130a5da-d2c5-446a-ae38-97f336540000.png",
+      "disc": "https://images.launchbox-app.com//fc06bc3b-289e-4ab1-ba8d-096b5977ce8f.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//21758762-c445-4f8b-a586-1eea8d8567df.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/psvita-homebrew-collection-1-14-2024/PSVita/Homebrew/Games/Chip%20and%20Dale%20Remastered.VPK"
+    }, 
+    {   
       "title": "CupHead",
       "system": "psvita",
       "fileName": "Cuphead.vpk",
@@ -25,16 +37,28 @@
       "url": "https://archive.org/download/psvita-homebrew-collection-1-14-2024/PSVita/Homebrew/Games/Cuphead.vpk"
     }, 
     {   
-      "title": "Streets Of Rage Remake", 
+      "title": "Zelda Navis Quest", 
       "system": "psvita",
-      "fileName": "Streets Of Rage Remake.7z",
-      "cover": "https://images.launchbox-app.com//dc26bc4a-5406-4c98-9a9a-485a3b25c743.png",
-      "disc": "https://images.launchbox-app.com//dbfb8686-0f48-488b-8795-4762ca9691aa.jpg",
+      "fileName": "Zelda Navis Quest.vpk",
+      "cover": "https://images.launchbox-app.com//b0ff43d5-02eb-4aae-9a53-76352dea2259.png",
+      "disc": "https://images.launchbox-app.com//0c942764-a363-4bc7-93a0-78b10247b5ea.png",
       "manual": null,
       "logo": "https://images.launchbox-app.com//a137ed21-05aa-40d1-8508-57b3988431d0.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/psvita-homebrew-collection-1-14-2024/PSVita/Homebrew/Games/Streets%20of%20Rage%20Remake.7z"
+      "url": "https://archive.org/download/psvita-homebrew-collection-1-14-2024/PSVita/Homebrew/Games/Zelda%20Navis%20Quest.vpk"
+    }, 
+    {   
+      "title": "Zelda Return of the hyilian", 
+      "system": "psvita",
+      "fileName": "Zelda Navis Quest.vpk",
+      "cover": "https://images.launchbox-app.com//b0ff43d5-02eb-4aae-9a53-76352dea2259.png",
+      "disc": "https://images.launchbox-app.com//0c942764-a363-4bc7-93a0-78b10247b5ea.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//a137ed21-05aa-40d1-8508-57b3988431d0.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/psvita-homebrew-collection-1-14-2024/PSVita/Homebrew/Games/Zelda%20Return%20of%20The%20Hylian.vpk"
     }, 
     {   
       "title": "The Curse of Issyos",
