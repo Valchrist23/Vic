@@ -49,7 +49,31 @@
       "url": "https://archive.org/download/psvita-homebrew-collection-1-14-2024/PSVita/Homebrew/Games/Cuphead.vpk"
     }, 
     {   
-      "title": "Zelda Navis Quest", 
+      "title": "Guacamelee", 
+      "system": "psvita",
+      "fileName": "Guacamelee.zip",
+      "cover": "https://images.launchbox-app.com//615090ca-c518-4c9f-a2b1-97424db5afd8.png",
+      "disc": "https://images.launchbox-app.com//90f0aedf-ff77-4d24-92c0-2441d343e50e.png",
+      "manual": null,
+      "logo": null,
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://ia800503.us.archive.org/6/items/sony_playstation_vita_nonpdrm/Guacamelee%21%20%28USA%29.zip"
+    }, 
+    {   
+      "title": "Salt And Sanctuary",
+      "system": "psvita",
+      "fileName": "Salt And Sanctuary (USA).zip",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_2347cb40-3214-4a2e-9a71-9541a39635f3.png",
+      "disc": "https://images.launchbox-app.com//c1b98482-4573-405b-bf8d-dfae62c94118.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//5c69aecf-ddc5-4776-ad3d-e1062825d978.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://ia800503.us.archive.org/6/items/sony_playstation_vita_nonpdrm/Salt%20and%20Sanctuary%20%28USA%29.zip"
+    }, 
+    {   
+      "title": "Zelda Navis Quest",
       "system": "psvita",
       "fileName": "Zelda Navis Quest.vpk",
       "cover": "https://images.launchbox-app.com//b0ff43d5-02eb-4aae-9a53-76352dea2259.png",
