@@ -37,6 +37,18 @@
       "url": "https://ia800404.us.archive.org/25/items/ps-vita-isos-and-translations/Catherine%20-%20Full%20Body%20%28English%20v1.0%29%5BEN%20DUB%5D%5Bvita3k%5D.zip"
     }, 
     {   
+      "title": "La-Mulana EX",
+      "system": "psvita",
+      "fileName": "La-Mulana EX.zip",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_5016eaf3-40dd-4558-981b-0075dc242756.png",
+      "disc": "https://images.launchbox-app.com//95bcb153-fc54-45a4-8df5-84a8391de66d.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//5986521c-aeff-45e4-8e99-e9021f34c1b2.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/vita_game_updates/PCSE00567%20La-Mulana%20EX%201.01.zip"
+    }, 
+    {   
       "title": "Chip n' Dale Remastered",
       "system": "psvita",
       "fileName": "Chip n' Dale Remastered.vpk",
@@ -70,7 +82,19 @@
       "logo": null,
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/sony_playstation_vita_nonpdrm/Salt%20and%20Sanctuary%20%28USA%29.zip"
+      "url": "https://archive.org/download/vita_game_updates/PCSB00189%20Guacamelee%21%201.03.zip"   
+    }, 
+    {   
+      "title": "Shovel Knight", 
+      "system": "psvita",
+      "fileName": "Shovel Knight.zip",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png",
+      "disc": "https://images.launchbox-app.com//30235a73-0036-4cb6-9ee2-4ce0baf755ca.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//e2ceb94e-953d-4188-ad71-055bb4bd6451.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/vita_game_updates/PCSE00640%20Shovel%20Knight%201.05.zip"
     }, 
     {   
       "title": "Salt And Sanctuary",
@@ -82,8 +106,20 @@
       "logo": "https://images.launchbox-app.com//5c69aecf-ddc5-4776-ad3d-e1062825d978.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/sony-playstation-vita-usa-full-set-nonpdrm-format/Salt%20and%20Sanctuary%20%5BPCSE01023%5D%20%5BUSA%5D%20%5BNoNpDRM%5D.zip"
+      "url": "https://archive.org/download/vita_game_updates/PCSB01072%20Salt%20and%20Sanctuary%201.01.zip"
     }, 
+    {   
+      "title": "Street Fighter X Tekken",
+      "system": "psvita",
+      "fileName": "Street Fighter X Tekken (USA).zip",
+      "cover": "https://images.launchbox-app.com//3e0c6312-f721-4df7-ab58-130c585de580.png",
+      "disc": "https://images.launchbox-app.com//ebaebfd8-f5be-4bf5-b802-ee850210f976.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//222e4167-9742-426d-9f74-09c4f11e5c7d.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/vita_game_updates/PCSG00063%20Street%20Fighter%20X%20Tekken%201.08.zip"
+    },
     {   
       "title": "Zelda Navis Quest",
       "system": "psvita",
