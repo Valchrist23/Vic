@@ -25,7 +25,19 @@
       "url": "https://archive.org/download/bstain-cot-m/Bstain-%20CotM.zip"
     }, 
     {   
-      "title": "Chip n' Dale Remastered", 
+      "title": "Catherin - Full Body", 
+      "system": "psvita",
+      "fileName": "Chip n' Dale Remastered.zip",
+      "cover": "https://images.launchbox-app.com//d81524e5-81de-4072-9f10-9a99280474ee.jpg",
+      "disc": null,
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//18929a6a-7be2-4354-9cce-e0bc60733abf.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://ia800404.us.archive.org/25/items/ps-vita-isos-and-translations/Catherine%20-%20Full%20Body%20%28English%20v1.0%29%5BEN%20DUB%5D%5Bvita3k%5D.zip"
+    }, 
+    {   
+      "title": "Chip n' Dale Remastered",
       "system": "psvita",
       "fileName": "Chip n' Dale Remastered.vpk",
       "cover": "https://images.launchbox-app.com//6130a5da-d2c5-446a-ae38-97f336540000.png",
