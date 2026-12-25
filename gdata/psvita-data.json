@@ -46,7 +46,7 @@
       "logo": "https://images.launchbox-app.com//5986521c-aeff-45e4-8e99-e9021f34c1b2.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/vita_game_updates/PCSE00567%20La-Mulana%20EX%201.01.zip"
+      "url": "https://archive.org/download/caballpala/LaMulEX.zip"
     }, 
     {   
       "title": "Chip n' Dale Remastered",
@@ -73,6 +73,18 @@
       "url": "https://archive.org/download/psvita-homebrew-collection-1-14-2024/PSVita/Homebrew/Games/Cuphead.vpk"
     }, 
     {   
+      "title": "Dario Chronicles",
+      "system": "psvita",
+      "fileName": "Cuphead.vpk",
+      "cover": "https://images.launchbox-app.com//ea46341a-fda5-467a-8b1d-03768fea3639.jpg",
+      "disc": "https://images.launchbox-app.com//fc06bc3b-289e-4ab1-ba8d-096b5977ce8f.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//46dd34f0-720a-4445-9ad0-8810037df3cd.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/caballpala/dariolacronic.zip"
+    }, 
+    {   
       "title": "Guacamelee", 
       "system": "psvita",
       "fileName": "Guacamelee.zip",
@@ -94,7 +106,7 @@
       "logo": "https://images.launchbox-app.com//e2ceb94e-953d-4188-ad71-055bb4bd6451.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/vita_game_updates/PCSE00640%20Shovel%20Knight%201.05.zip"
+      "url": "https://archive.org/download/caballpala/caballpala.zip"
     }, 
     {   
       "title": "Salt And Sanctuary",
@@ -106,7 +118,7 @@
       "logo": "https://images.launchbox-app.com//5c69aecf-ddc5-4776-ad3d-e1062825d978.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": ""
+      "url": "https://archive.org/download/caballpala/salysantuario.zip"
     }, 
     {   
       "title": "Street Fighter X Tekken",
