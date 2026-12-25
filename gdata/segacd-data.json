@@ -25,7 +25,19 @@
       "url": "https://archive.org/download/final-fight-cd-eu-jp-us-1993-beat-em-up-chd-iso-mega-cd-sega-cd/Final%20Fight%20CD%20%28EU%29%20%281993%29%20%28Beat%20Em%20Up%29%20%28CHD%29%20%28Mega%20CD%29.zip/Final%20Fight%20CD%20%28EU%29%20%281993%29%20%28Beat%20Em%20Up%29%20%28CHD%29%20%28Mega%20CD%29%2FFinal%20Fight%20CD%20%28EU%29%20%281993%29%20%28Beat%20Em%20Up%29%20%28CHD%29%20%28Mega%20CD%29.chd"
     },
     {
-      "title": "Snatcher",
+      "title": "Popful Mail",
+      "fileName": "Popful Mail.zip",
+      "system": "segacd",
+      "cover": "https://images.launchbox-app.com//34cdbb7b-7891-4e31-a2bf-91e0d14eba5f.png",
+      "disc": "https://images.launchbox-app.com//c3a94bea-8675-44ac-af94-0707c97098aa.png",
+      "manual": "https://archive.org/download/popful-mail-magical-fantasy-adventure-jp-us-1994-adventure-metroidvania-bin-chd-iso-mega-cd/MANUAL%20US%20---%20Popful%20Mail%20-%20Magical%20Fantasy%20Adventure%20%281994%29%20%28Adventure%2CMetroidvania%29%20%28Sega%20CD%29.pdf",
+      "logo": "https://gamesdb-images.launchbox-app.com/r2_e9597617-d408-43ad-9851-1959af62f760.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/popful-mail-magical-fantasy-adventure-jp-us-1994-adventure-metroidvania-bin-chd-iso-mega-cd/Popful%20Mail%20-%20Magical%20Fantasy%20Adventure%20%28US%29%20%281994%29%20%28Adventure%2CMetroidvania%29%20%28CHD%29%20%28Sega%20CD%29.zip"
+    },
+    {
+      "title": "Snatcher",  
       "system": "segacd",
       "fileName": "Snatcher (USA).chd",
       "cover": "https://images.launchbox-app.com/46d6ef3f-bfeb-4279-8979-38221b3a0538.png",
