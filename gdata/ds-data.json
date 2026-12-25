@@ -1893,16 +1893,16 @@
   {
     "title": "Contra 4",
     "system": "ds",
-    "fileName": null,
-    "cover": "box cover thumbnail",
-    "disc": null,
+    "fileName": "Contra 4.zip",
+    "cover": "https://gamesdb-images.launchbox-app.com/r2_98237a74-515d-4689-aaf0-3aa0ed3b7ab3.png",
+    "disc": "https://gamesdb-images.launchbox-app.com/r2_529acf3a-7c0d-436e-90fd-8db521098c9d.png",
     "manual": null,
-    "logo": null,
+    "logo": "https://images.launchbox-app.com//1744b094-a0a9-4ea5-9211-4c21501e7571.png",
     "gameplay": null,
     "soundtrack": null,
     "genres": "Action",
     "released": 2007,
-    "url": null
+    "url": "https://archive.org/download/contra-4-jp-us-2007-run-and-gun-nintendo-ds/Contra%204%20%28US%29%20%282007%29%20%28Run%20And%20Gun%29%20%28Nintendo%20DS%29.zip"
   },
   {
     "title": "Cooking Mama",
