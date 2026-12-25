@@ -1,6 +1,18 @@
 {
   "games": [
     {
+      "title": "Macross Skull Leader",
+      "system": "pc98",
+      "fileName": "Rusty.zip",
+      "cover": "https://images.launchbox-app.com//b6a79e03-3182-48bd-a533-d8d82f3b0c6f.jpg",
+      "disc": "https://images.launchbox-app.com//91621870-47e3-4e79-b48e-7a507d9c3279.png",
+      "manual": "https://archive.org/download/Rusty_Manual/Rusty_Manual.pdf",
+      "logo": "https://images.launchbox-app.com//754375f2-b639-4a96-a94e-621e9f931d42.png",
+      "gameplay": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/pc98rusty.m3u",
+      "url": "https://archive.org/download/nec-pc-9801-translations/Macross%20Skull%20Leader%20Complete%20Pack%20%5BT-En%20by%20Nebulous%20Translations%20v1.0%5D%5BAdd%20by%20doochio%5D.zip"
+    },
+    {
       "title": "Rusty",
       "system": "pc98",
       "fileName": "Rusty.zip",
@@ -10,7 +22,31 @@
       "logo": "https://images.launchbox-app.com//754375f2-b639-4a96-a94e-621e9f931d42.png",
       "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/pc98rusty.m3u",
-      "url": "https://archive.org/download/nec-pc-9801-translations/Rusty%20%5BT-En%20by%2046%20OkuMen%20v1.0.3%5D.zip"
+      "url": "https://archive.org/download/nec-pc-9801-translations/Rusty%20%5BT-En%20by%2046%20OkuMen%20v1.0.3%5D.zip"  
+    },
+    {
+      "title": "Slayers",
+      "system": "pc98",
+      "fileName": "Slayers.zip",
+      "cover": "https://images.launchbox-app.com//0aaa9a27-6e1e-4582-a175-45944e8b0d4a.png",
+      "disc": "https://images.launchbox-app.com//a985a635-19af-4918-bc0e-51e1af4f30f2.jpg",
+      "manual": "https://archive.org/download/Rusty_Manual/Rusty_Manual.pdf",
+      "logo": "https://gamesdb-images.launchbox-app.com/r2_923857a7-b532-49d1-bc1c-1b9a5e16ecce.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/nec-pc-9801-translations/Slayers%20%5BT-En%20by%20Alpharobo%2C%20EsperKnight%20%26%20filler%20v1.0%5D.zip"  
+    },
+    {
+      "title": "Steam-Hearts",
+      "system": "pc98",
+      "fileName": "Rusty.zip",
+      "cover": "https://images.launchbox-app.com//4f64729e-3f0b-4efd-9a9a-3aa815c7a4bb.jpg",
+      "disc": "https://images.launchbox-app.com//b7578db4-836e-4dad-a2fc-6811dc2aea9b.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//3f6f1d0c-f692-429b-97d6-371d2733f6c5.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/nec-pc-9801-translations/Steam%20Heart%27s%20%5BT-En%20by%20Psyklax%20v0.99%5D%5BReal%20Hardware%20Fix%20by%20Elrinth%5D.zip" 
     }
     ]
 }
