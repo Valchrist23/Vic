@@ -154,7 +154,7 @@
       "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/contra3alienwars.m3u",
       "url": "https://archive.org/download/snesromsetcompleate/Demon%27s%20Crest%20%28U%29%20%5B%21%5D.zip"
-    },
+    },       
     {         
       "title": "Final Fantasy III",
       "system": "snes",
@@ -167,7 +167,20 @@
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/finalfantasyvi.m3u",
       "url": "https://archive.org/download/snesromsetcompleate/Final%20Fantasy%20III%20%28U%29%20%28V1.1%29%20%5B%21%5D.zip"
     },
-    {
+    {         
+      "title": "Hagane The Final Conflict",
+      "system": "snes",
+      "fileName": "Hagane The Final Conflict.zip",
+      "cover": "https://images.launchbox-app.com//10f83ceb-36a2-4645-9d63-21c3b6e80f0b.png",
+      "disc": "https://images.launchbox-app.com//19dd8aa4-26f6-4d56-bae4-e9b419f4ee1e.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//bec80fe5-2f43-425e-b106-24ca77a71c85.png",
+      "gameplay": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/finalfantasyvi.m3u",
+      "url": "https://archive.org/download/hagane-the-final-conflict-eu-jp-us-1994-action-super-nintendo/Hagane%20-%20The%20Final%20Conflict%20%28US%29%20%281994%29%20%28Action%29%20%28Super%20Nes%29.zip"
+    },
+    
+    { 
       "title": "Illusion Of Gaia",
       "system": "snes",
       "fileName": "Illusion of Gaia (U) [!].zip",
