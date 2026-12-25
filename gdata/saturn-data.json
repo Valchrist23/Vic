@@ -23,6 +23,18 @@
       "gameplay": "https://www.youtube.com/watch?v=ifP3Afn4HGA&t=7s",
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevaniasotn.m3u",
       "url": "https://archive.org/download/akumajou-dracula-x-gekka-no-yasoukyoku-japan-2-m_202507/Akumajou%20Dracula%20X%20-%20Gekka%20no%20Yasoukyoku%20%28Japan%29%20%282M%29.chd"
+     },  
+     {
+      "title": "Crimewave",
+      "system": "saturn",
+      "fileName": "Crimewave.chd",
+      "cover": "https://images.launchbox-app.com//c0d8d08e-f01b-47e2-a7cf-d32082baf67e.png",
+      "disc": "https://images.launchbox-app.com//afb59823-eaf5-4269-b18c-083a652422d9.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//585c9369-6cc4-420a-9a32-9f300c1039cf.png",
+      "gameplay": "https://www.youtube.com/watch?v=ifP3Afn4HGA&t=7s",
+      "soundtrack": null,
+      "url": "https://archive.org/download/SSCHD-Arquivista/Crimewave%20%28US%29.chd"
      },
      {
       "title": "Deep Fear",
