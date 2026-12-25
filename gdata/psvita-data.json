@@ -131,7 +131,19 @@
       "gameplay": null,
       "soundtrack": null,
       "url": ""
-    },
+    }, 
+    {   
+      "title": "Guacamelee",
+      "system": "psvita",
+      "fileName": "Guacamelee.zip",
+      "cover": "https://images.launchbox-app.com//615090ca-c518-4c9f-a2b1-97424db5afd8.png",
+      "disc": "https://images.launchbox-app.com//90f0aedf-ff77-4d24-92c0-2441d343e50e.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//431806ec-f57f-4249-9083-01767ff3bd3f.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/caballpala/wakamole.zip"
+    }, 
     {   
       "title": "Zelda Navis Quest",
       "system": "psvita",
