@@ -892,13 +892,13 @@
       "title": "BlazBlue: Calamity Trigger Portable",
       "system": "psp",
       "fileName": "BlazBlue: Calamity Trigger Portable",
-      "cover": null,
-      "disc": null,
+      "cover": "https://images.launchbox-app.com//0849430f-9469-40a6-83af-8e297c685688.png",
+      "disc": "https://images.launchbox-app.com//f4458a76-cf43-41f3-979e-6a69c022a257.png",
       "manual": null,
-      "logo": null,
+      "logo": "https://images.launchbox-app.com//18089e60-b0a6-4713-b4ca-ca59a0b8bd3d.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": null
+      "url": "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/BlazBlue%20-%20Calamity%20Trigger%20%28USA%29%20%28En%2CJa%2CZh%2CKo%29.chd"
     },
     {
       "title": "Bliss Island",
@@ -1096,13 +1096,13 @@
       "title": "Burnout: Legends",
       "system": "psp",
       "fileName": "Burnout: Legends",
-      "cover": null,
-      "disc": null,
+      "cover": "https://images.launchbox-app.com//42658388-5e95-4ea4-978c-0a7d2408f170.png",
+      "disc": "https://images.launchbox-app.com//ce329e82-a6b1-4ef6-9c2e-eb7464526fd3.png",
       "manual": null,
-      "logo": null,
+      "logo": "https://images.launchbox-app.com//e7aa7b75-fe16-4aef-b6a2-e6cad078a12f.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": null
+      "url": "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Burnout%20Legends%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29%20%28v1.00%29.chd"
     },
     {
       "title": "Bust-a-Move Deluxe",
@@ -1607,6 +1607,18 @@
       "gameplay": null,
       "soundtrack": null,
       "url": "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Echochrome%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CRu%29.chd"
+    },
+    {
+      "title": "Ghostbusters The Videogame",
+      "system": "psp",
+      "fileName": "Ghostbusters the Videogame.chd",
+      "cover": "https://images.launchbox-app.com//6c4aac80-bf2c-4f56-bf39-c60d7fcb81e0.png",
+      "disc": "https://images.launchbox-app.com//67b7c5bd-5c32-40a9-85ee-d025ceae785c.png",
+      "manual": null,
+      "logo": "https://gamesdb-images.launchbox-app.com/r2_ab153e1d-b2dd-4e4e-ab82-a842311e52ba.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/psp-chd-zstd-redump-part1/psp-chd-zstd/Ghostbusters%20-%20The%20Video%20Game%20%28USA%29.chd"
     },
     {
       "title": "The 3rd Birthday",
