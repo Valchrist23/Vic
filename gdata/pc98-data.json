@@ -1,16 +1,52 @@
 {
   "games": [
     {
+      "title": "Dead Of The Brain",
+      "system": "pc98",
+      "fileName": "Dead Of The Brain.zip",
+      "cover": "https://images.launchbox-app.com//4ca0ba6e-b91e-4266-9649-fd504c00ce48.png",
+      "disc": "https://images.launchbox-app.com//be09c421-348c-415e-adfd-dcefd95cd214.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//8ef1e03c-cdac-464b-b445-ce61295a6e42.png",
+      "gameplay": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/pc98rusty.m3u",
+      "url": "https://archive.org/download/nec-pc-9801-translations/Dead%20of%20the%20Brain%20-%20Cry%20of%20the%20Dead%20%5BT-En%20by%20WINE%20v1.0b%5D.zip"
+    }, 
+    {
+      "title": "Dead Of The Brain 2",
+      "system": "pc98",
+      "fileName": "Dead Of The Brain 2.zip",
+      "cover": "https://images.launchbox-app.com//cc5ca9bd-ec76-4945-8d88-e174ef933174.jpg",
+      "disc": "https://images.launchbox-app.com//6b116e94-9e3b-498e-a7b6-89f1c8ff33b9.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//8ef1e03c-cdac-464b-b445-ce61295a6e42.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/nec-pc-9801-translations/Dead%20of%20the%20Brain%202%20%5BT-En%20by%20WINE%20v1.01%5D.zip"
+    },     
+    {
       "title": "Macross Skull Leader",
       "system": "pc98",
       "fileName": "Rusty.zip",
       "cover": "https://images.launchbox-app.com//b6a79e03-3182-48bd-a533-d8d82f3b0c6f.jpg",
       "disc": "https://images.launchbox-app.com//91621870-47e3-4e79-b48e-7a507d9c3279.png",
-      "manual": "https://archive.org/download/Rusty_Manual/Rusty_Manual.pdf",
+      "manual": null,
       "logo": "https://images.launchbox-app.com//754375f2-b639-4a96-a94e-621e9f931d42.png",
       "gameplay": null,
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/pc98rusty.m3u",
+      "soundtrack": null,
       "url": "https://archive.org/download/nec-pc-9801-translations/Macross%20Skull%20Leader%20Complete%20Pack%20%5BT-En%20by%20Nebulous%20Translations%20v1.0%5D%5BAdd%20by%20doochio%5D.zip"
+    }, 
+    {
+      "title": "Farland Story",
+      "system": "pc98",
+      "fileName": "Rusty.zip",
+      "cover": "https://images.launchbox-app.com//d0b9aa28-1421-4011-855b-5bf48f21bd7d.png",
+      "disc": "https://images.launchbox-app.com//1c831de3-379b-4b85-957d-63266b8c3324.png",
+      "manual": "https://archive.org/download/Rusty_Manual/Rusty_Manual.pdf",
+      "logo": "https://images.launchbox-app.com//71e178b0-b3d1-4827-a4d0-a59b4cc9c2be.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/nec-pc-9801-translations/Farland%20Story%20%5BT-En%20by%20BTAxis%20v1.0%5D.zip"  
     },
     {
       "title": "Rusty",
@@ -25,16 +61,16 @@
       "url": "https://archive.org/download/nec-pc-9801-translations/Rusty%20%5BT-En%20by%2046%20OkuMen%20v1.0.3%5D.zip"  
     },
     {
-      "title": "Slayers",
+      "title": "Night Slave",
       "system": "pc98",
       "fileName": "Slayers.zip",
-      "cover": "https://images.launchbox-app.com//0aaa9a27-6e1e-4582-a175-45944e8b0d4a.png",
-      "disc": "https://images.launchbox-app.com//a985a635-19af-4918-bc0e-51e1af4f30f2.jpg",
-      "manual": "https://archive.org/download/Rusty_Manual/Rusty_Manual.pdf",
-      "logo": "https://gamesdb-images.launchbox-app.com/r2_923857a7-b532-49d1-bc1c-1b9a5e16ecce.png",
+      "cover": "https://images.launchbox-app.com//829f5a80-bc0c-45fc-b2f8-adb1057a17d6.png",
+      "disc": "https://gamesdb-images.launchbox-app.com/r2_a8d699b3-bb28-40bb-935c-013fb30f085f.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//e1b5917f-1c8a-43cf-8280-09ac5861a00f.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/nec-pc-9801-translations/Slayers%20%5BT-En%20by%20Alpharobo%2C%20EsperKnight%20%26%20filler%20v1.0%5D.zip"  
+      "url": "https://archive.org/download/nec-pc-9801-translations/Night%20Slave%20%5BT-En%20by%20BabaJeanmel%2C%20Valley%20Bell%20%26%20Kirinn%20B%20v1.0%5D.zip"  
     },
     {
       "title": "Steam-Hearts",
