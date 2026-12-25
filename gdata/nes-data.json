@@ -251,8 +251,20 @@
       "gameplay": "https://www.youtube.com/watch?v=G3ShxdTJ0Gw",
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevania3draculascurse.m3u",
       "url": "https://archive.org/download/firmware_20261222/Castlevania%20III%20-%20All%20Heroes%20in%20Party%20-%20Together%20-%20English%20Pack.nes"
-    },
+    }, 
     {
+      "title": "Castlevania Symphony Of The Night", 
+      "system": "nes",
+      "fileName": "Castlevania Symphony Of The Night.zip",
+      "cover": "https://images.launchbox-app.com//ec74e7ad-8e49-43fb-9970-7a6cbb76e065.png",
+      "disc": "https://images.launchbox-app.com//8879fd11-a50a-407a-894c-fbc899c9d15f.png",
+      "manual": "https://archive.org/download/NESManuals/Castlevania%20III%20-%20Dracula%27s%20Curse%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//f5028069-0e6d-43dd-8157-ca039a21717c.png",
+      "gameplay": "https://www.youtube.com/watch?v=G3ShxdTJ0Gw",
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevania3draculascurse.m3u",
+      "url": "https://archive.org/download/castlevania-symphony-of-the-night-nes-port-v-0.836-enhanced/Castlevania%20-%20Symphony%20of%20the%20Night%20%28NES%20Port%20v0.836%29%20%28Enhanced%29.zip"
+    }, 
+    {  
       "title": "Contra",
       "system": "nes",
       "fileName": "Contra (USA).zip",
