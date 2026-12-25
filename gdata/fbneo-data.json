@@ -541,8 +541,20 @@
       "gameplay": "https://www.youtube.com/watch?v=ifP3Afn4HGA&t=7s",
       "soundtrack": null,
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/knights.7z" 
+     }, 
+    {
+      "title": "Ninja Baseball Bat Man",
+      "system": "fbneo",
+      "fileName": "nbbatman",
+      "cover": "https://images.launchbox-app.com//61e1a17a-7b79-402d-805d-ec85c73c7f1f.png",
+      "disc": "https://images.launchbox-app.com//c8e45989-60e2-4eda-8aeb-324de18315f2.png",
+      "manual": "https://images.launchbox-app.com//bb77dfc4-27b8-4be3-a9ec-7fe4bc19a005.jpg",
+      "logo": "https://images.launchbox-app.com//040d63ab-d1b4-4f81-b3e8-bac2ab9a8786.png",
+      "gameplay": "https://www.youtube.com/watch?v=ifP3Afn4HGA&t=7s",
+      "soundtrack": null,
+      "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/nbbatman.zip" 
      },
-     {
+    {
       "title": "Robocop",
       "system": "fbneo",
       "fileName": "robocop",
