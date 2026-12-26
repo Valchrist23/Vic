@@ -685,8 +685,20 @@
       "gameplay": null,
       "soundtrack": null,
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/samsho5.7z"
-     },
+     },   
      {  
+      "title": "Smash TV",
+      "system": "fbneo",
+      "fileName": "smashtv.zip",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_65bc6f24-9b3f-46bd-90a6-a4f48306393f.png",
+      "disc": "https://images.launchbox-app.com//17164546-f84d-4a87-b926-c3db02481d1f.png",
+      "manual": "https://images.launchbox-app.com//092dcf56-b27a-4111-ba6a-673603b2bb77.png",
+      "logo": "https://images.launchbox-app.com//28af8ef8-a859-4c7e-9e9e-0511b6a4f7c9.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/smashtv.zip"
+     },
+    {  
       "title": "Super Street Fighter 2 Turbo",
       "system": "fbneo",
       "fileName": "ssf2t.zip",
@@ -744,7 +756,7 @@
       "logo": "https://images.launchbox-app.com//0030e4bb-7dcf-4c78-aba4-873f5deb7d9d.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/sfiii2.zip"
+      "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/sfiii3u.zip"
      },
      {
       "title": "The Simpsons",
