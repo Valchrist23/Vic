@@ -10,7 +10,7 @@
       "logo": "https://images.launchbox-app.com//702db1ac-e552-4f83-a1de-cac1ba847d57.png",
       "gameplay": "https://www.youtube.com/watch?v=f_rskSkXjZs",
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/actriser.m3u",
-      "url": "null"
+      "url": "https://archive.org/download/snesromsetcompleate/ActRaiser%20%28U%29%20%5B%21%5D.zip"
     },
     {
       "title": "ActRiser 2",
@@ -22,6 +22,7 @@
       "logo": "https://images.launchbox-app.com//f44d5639-037c-4015-ac64-064fd52acdf5.png",
       "gameplay": "https://www.youtube.com/watch?v=22SOTDNQvkI",
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/music/snes/fzero.m3u"
+      "url": "https://archive.org/download/snesromsetcompleate/ActRaiser%202%20%28U%29%20%5B%21%5D.zip"
     },
     {
       "title": "Aladdin",
@@ -205,6 +206,67 @@
       "url": "https://archive.org/download/snesromsetcompleate/Mega%20Man%20X%20%28U%29%20%28V1.1%29%20%5B%21%5D.zip"
     },
     {
+      "title": "Mega Man X2",
+      "system": "snes",
+      "fileName": "Mega Man X2.zip",
+      "cover": "https://images.launchbox-app.com//db197175-82ed-41ff-ad31-fe8c01dd33c9.png",
+      "disc": "https://images.launchbox-app.com//b52f7d6f-60a4-4341-8fc4-0cdeb9c6bc49.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//f4170025-f936-4e64-87f8-9d3bd7978b07.png",
+      "gameplay": "https://www.youtube.com/watch?v=wNdHQ_29mAs",
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/megamanx.m3u",
+      "url": "https://archive.org/download/snesromsetcompleate/Mega%20Man%20X%202%20%28U%29%20%5B%21%5D.zip"
+    },
+    {
+      "title": "Prince Of Persia",
+      "system": "snes",
+      "fileName": "Prince Of Persia (U).zip",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_35d4ddf5-8ecf-48e7-8a85-fa3f4e3251cd.png",
+      "disc": "https://images.launchbox-app.com//b121ae2c-a434-4612-b9b7-48f674d21c79.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//4fe6aaa0-1b11-43fd-bdd1-7bee68287280.png",
+      "gameplay": "https://www.youtube.com/watch?v=SjbA9VE-Y44",
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/streetfighter2snes.m3u",
+      "url": "https://archive.org/download/snesromsetcompleate/Prince%20of%20Persia%20%28U%29.zip"
+    },
+    {
+      "title": "Prince Of Persia 2",
+      "system": "snes",
+      "fileName": "Prince Of Persia 2 (U).zip",
+      "cover": "https://images.launchbox-app.com//da8ec140-04f6-40ce-a158-9e29ac6371cd.png",
+      "disc": "https://images.launchbox-app.com//d54cad65-7b1f-47da-a59c-e6569dcb3ed3.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//85fb1528-fe78-4df3-8bb5-fcbb2817a814.png",
+      "gameplay": "https://www.youtube.com/watch?v=SjbA9VE-Y44",
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/streetfighter2snes.m3u",
+      "url": "https://archive.org/download/snesromsetcompleate/Prince%20of%20Persia%202%20-%20The%20Shadow%20%26%20The%20Flame%20%28U%29.zip"
+    },
+    {
+      "title": "RoboCop 3",
+      "system": "snes",
+      "fileName": "Robocop 3 (U) [!].zip",
+      "cover": "https://images.launchbox-app.com//b76b7621-c530-44d9-97f4-a68823dfd26e.png",
+      "disc": "https://images.launchbox-app.com//8c0037c1-1a3e-4f9f-929e-6ac977c5ebff.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//8491dd25-e1fa-4d2e-bd21-b919fc05d26a.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/snesromsetcompleate/Robocop%203%20%28U%29.zip"
+    },
+    
+    {
+      "title": "RoboCop Versus The Terminator",
+      "system": "snes",
+      "fileName": "Robocop VS. The Terminator (U) [!].zip",
+      "cover": "https://images.launchbox-app.com//13f757be-912d-478c-aad3-3a79eae70e4b.png",
+      "disc": "https://images.launchbox-app.com//6ff42d6e-281f-4997-af87-1ad5d85f9ac8.png",
+      "manual": null,
+      "logo": "https://gamesdb-images.launchbox-app.com/r2_0e1c309f-c799-41f6-9925-eb912c3b9367.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/snesromsetcompleate/Robocop%20Versus%20The%20Terminator%20%28U%29.zip"
+    },
+    {
       "title": "Street Fighter II - The World Warrior",
       "system": "snes",
       "fileName": "Street Fighter II - The World Warrior (U) [!].zip",
@@ -227,6 +289,30 @@
       "gameplay": "https://www.youtube.com/watch?v=CkcuYDuqQKc",
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/thelegendofzeldaalinktotepast.m3u",
       "url": "https://archive.org/download/snesromsetcompleate/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20%28U%29%20%5B%21%5D.zip"
+     },  
+     { 
+      "title": "Spider-Man And Venom Maximum Carnage",
+      "system": "snes",
+      "fileName": "Spider-Man And Venom Maximum Carnage (U).zip",
+      "cover": "https://images.launchbox-app.com//d920de55-19ff-476a-b821-55d9e620d470.png",
+      "disc": "https://images.launchbox-app.com//b602ef8c-be0b-45ed-8ba0-c8e0baf212dc.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//ba93af9f-e693-465d-8468-0b9b0fca9b28.png",
+      "gameplay": "https://www.youtube.com/watch?v=i9eZ3JAWjfo",
+      "soundtrack": null,
+      "url": "https://archive.org/download/snesromsetcompleate/Spider-Man%20%26%20Venom%20-%20Maximum%20Carnage%20%28U%29.zip"
+     },
+     { 
+      "title": "Spider-Man Separation Anxiety",
+      "system": "snes",
+      "fileName": "Spider-Man Separation Anxiety (U).zip",
+      "cover": "https://images.launchbox-app.com//c3548a37-4b3d-4b35-906b-1f351b7b59b2.png",
+      "disc": "https://images.launchbox-app.com//d37ee34b-13f0-4a99-bc99-1c917e445393.png",
+      "manual": null,
+      "logo": "https://gamesdb-images.launchbox-app.com/r2_c20ac093-c971-4c82-ae51-4673d372ccb2.png",
+      "gameplay": "https://www.youtube.com/watch?v=i9eZ3JAWjfo",
+      "soundtrack": null,
+      "url": "https://archive.org/download/snesromsetcompleate/Spider-Man%20%26%20Venom%20-%20Separation%20Anxiety%20%28U%29.zip"
      },
      { 
       "title": "Teenage Mutant Ninja Turtles - Turtles In Time",
@@ -251,6 +337,30 @@
       "gameplay": null,
       "soundtrack": null,
       "url": "https://archive.org/download/snesromsetcompleate/Teenage%20Mutant%20Ninja%20Turtles%20-%20Tournament%20Fighters%20%28U%29.zip"
+     },  
+     { 
+      "title": "Wild Guns",
+      "system": "snes",
+      "fileName": "Wild Guns (U).zip",
+      "cover": "https://images.launchbox-app.com//e8e8568d-df0a-4f2e-bc73-ef7b3a0759c3.png",
+      "disc": "https://images.launchbox-app.com//2cf1f954-5a28-45f8-b2c6-1a71946f4bcc.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//84e4f03f-0330-41e1-af1b-c41df7c77302.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/snesromsetcompleate/Wild%20Guns%20%28U%29.zip"
+     },  
+     {
+      "title": "X-Men Mutant Apocalypse",
+      "system": "snes",
+      "fileName": "X-Men Mutant Apocalypse (U).zip",
+      "cover": "https://images.launchbox-app.com//61e9536c-2598-4806-a570-8e17f415ec21.png",
+      "disc": "https://images.launchbox-app.com//e48e70b8-ebdd-44b2-af77-74de78dd9e7f.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//73a0d202-cd8d-4267-bae2-4d3dcf8a77ab.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/snesromsetcompleate/X-Men%20-%20Mutant%20Apocalypse%20%28U%29.zip"
      }
     ]
 }
