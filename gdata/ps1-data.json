@@ -239,6 +239,18 @@
       "gameplay": "https://www.youtube.com/watch?v=ATSxw2FSHdA",
       "soundtrack": null,
       "url": "https://archive.org/download/chd_psx/CHD-PSX-USA/MediEvil%20II%20%28USA%29.chd"
+    },  
+    {
+      "title": "Mega Man X3",
+      "system": "ps1",
+      "fileName": "Mega Man X3 (USA).chd",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_98c1311d-84ae-4ce7-b121-9b874c510a00.png",
+      "disc": "https://images.launchbox-app.com//b40816a3-6b02-42e0-a289-5c820947d1ef.png",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Mega%20Man%20X4%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//55b67e15-2789-4fc0-bc92-efbe284596b5.png",
+      "gameplay": "https://www.youtube.com/watch?v=Kkpf6f7J5Xc",
+      "soundtrack": null,
+      "url": "https://archive.org/download/ps1-rip-chd-ck/Megaman%20X3.chd"
     },
     {
       "title": "Mega Man X4",
