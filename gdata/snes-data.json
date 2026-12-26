@@ -21,7 +21,7 @@
       "manual": "https://archive.org/download/snes-manual-archive/ActRaiser%202%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com//f44d5639-037c-4015-ac64-064fd52acdf5.png",
       "gameplay": "https://www.youtube.com/watch?v=22SOTDNQvkI",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/music/snes/fzero.m3u"
+      "soundtrack": null,
       "url": "https://archive.org/download/snesromsetcompleate/ActRaiser%202%20%28U%29%20%5B%21%5D.zip"
     },
     {
@@ -179,8 +179,7 @@
       "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/finalfantasyvi.m3u",
       "url": "https://archive.org/download/hagane-the-final-conflict-eu-jp-us-1994-action-super-nintendo/Hagane%20-%20The%20Final%20Conflict%20%28US%29%20%281994%29%20%28Action%29%20%28Super%20Nes%29.zip"
-    },
-    
+    },    
     { 
       "title": "Illusion Of Gaia",
       "system": "snes",
@@ -225,7 +224,7 @@
       "disc": "https://images.launchbox-app.com//b121ae2c-a434-4612-b9b7-48f674d21c79.png",
       "manual": null,
       "logo": "https://images.launchbox-app.com//4fe6aaa0-1b11-43fd-bdd1-7bee68287280.png",
-      "gameplay": "https://www.youtube.com/watch?v=SjbA9VE-Y44",
+      "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/streetfighter2snes.m3u",
       "url": "https://archive.org/download/snesromsetcompleate/Prince%20of%20Persia%20%28U%29.zip"
     },
@@ -237,8 +236,8 @@
       "disc": "https://images.launchbox-app.com//d54cad65-7b1f-47da-a59c-e6569dcb3ed3.png",
       "manual": null,
       "logo": "https://images.launchbox-app.com//85fb1528-fe78-4df3-8bb5-fcbb2817a814.png",
-      "gameplay": "https://www.youtube.com/watch?v=SjbA9VE-Y44",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/streetfighter2snes.m3u",
+      "gameplay": null,
+      "soundtrack": null,
       "url": "https://archive.org/download/snesromsetcompleate/Prince%20of%20Persia%202%20-%20The%20Shadow%20%26%20The%20Flame%20%28U%29.zip"
     },
     {
@@ -253,7 +252,6 @@
       "soundtrack": null,
       "url": "https://archive.org/download/snesromsetcompleate/Robocop%203%20%28U%29.zip"
     },
-    
     {
       "title": "RoboCop Versus The Terminator",
       "system": "snes",
