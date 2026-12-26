@@ -601,19 +601,7 @@
       "gameplay": "https://www.youtube.com/watch?v=ifP3Afn4HGA&t=7s",
       "soundtrack": null,
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/mvsc.7z"            
-     },
-     {
-      "title": "Street Fighter Alpha 3",
-      "system": "fbneo",
-      "fileName": "sfa3.7z",
-      "cover": "https://images.launchbox-app.com//701014d3-93ed-434d-9826-729efef3bdb0.jpg",
-      "disc": "https://images.launchbox-app.com//82901782-e7f0-4c39-871f-95c617f2f4b4.png",
-      "manual": "https://images.launchbox-app.com//9c048b70-5ef0-4d0d-94d2-ac2a6421172e.png",
-      "logo": "https://images.launchbox-app.com//b7a887cf-e5f4-498f-8a79-a0418dcf4800.png",
-      "gameplay": "https://www.youtube.com/watch?v=ifP3Afn4HGA&t=7s",
-      "soundtrack": null,
-      "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/sfa3.7z"
-     },
+     },  
      {
       "title": "Marvel Super Heroes VS Street Fighter",
       "system": "fbneo",
@@ -711,6 +699,54 @@
       "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/ssf2t.zip"
      },
      {
+      "title": "Street Fighter Alpha 3",
+      "system": "fbneo",
+      "fileName": "sfa3.7z",
+      "cover": "https://images.launchbox-app.com//701014d3-93ed-434d-9826-729efef3bdb0.jpg",
+      "disc": "https://images.launchbox-app.com//82901782-e7f0-4c39-871f-95c617f2f4b4.png",
+      "manual": "https://images.launchbox-app.com//9c048b70-5ef0-4d0d-94d2-ac2a6421172e.png",
+      "logo": "https://images.launchbox-app.com//b7a887cf-e5f4-498f-8a79-a0418dcf4800.png",
+      "gameplay": "https://www.youtube.com/watch?v=ifP3Afn4HGA&t=7s",
+      "soundtrack": null,
+      "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/sfa3.7z"
+     },   
+     {
+      "title": "Street Fighter III: New Generatiooon",
+      "system": "fbneo",
+      "fileName": "sfiiiu.zip",
+      "cover": "https://images.launchbox-app.com//d74598f3-8a4d-47f0-b1df-62dff6eed90f.png",
+      "disc": "https://images.launchbox-app.com//73758660-fc05-441b-bd70-e6434b897d8f.png",
+      "manual": "https://images.launchbox-app.com//01802cc0-8dcc-47de-b58e-19bc81490ca1.jpg",
+      "logo": "https://gamesdb-images.launchbox-app.com/r2_0d36e301-17dd-437a-b26a-2c8b0f720f0f.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/sfiiiu.zip"
+     },
+     {
+      "title": "Street Fighter III: 2nd Impact: Giant Attack",
+      "system": "fbneo",
+      "fileName": "sfiii2.zip",
+      "cover": "https://images.launchbox-app.com//677301df-4bb0-4887-a14c-c7aebee95b13.png",
+      "disc": "https://images.launchbox-app.com//8e0c8d03-773b-4083-9309-59ad2414248f.png",
+      "manual": "https://images.launchbox-app.com//1e666598-fac3-47bb-963a-adcc56660293.jpg",
+      "logo": "https://images.launchbox-app.com//cdb2e2b6-2b3d-44f8-9da0-e90dcc0630da.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/sfiii2.zip"
+     },
+     {
+      "title": "Street Fighter III: 3rd Strike: Fight For The Future",
+      "system": "fbneo",
+      "fileName": "sfiii2.zip",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_d14e04b2-9796-4582-90d5-49cb58b776d1.png",
+      "disc": "https://images.launchbox-app.com//9dfe5e89-a183-4d1c-8940-f327c82bb1c9.png",
+      "manual": "https://images.launchbox-app.com//13b2701c-e941-4e19-8b89-0a5deda0d673.png",
+      "logo": "https://images.launchbox-app.com//0030e4bb-7dcf-4c78-aba4-873f5deb7d9d.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/cylums-final-burn-neo-rom-collection/Cylum%27s%20FinalBurn%20Neo%20ROM%20Collection%20%2802-18-21%29/sfiii2.zip"
+     },
+     {
       "title": "The Simpsons",
       "system": "fbneo",
       "fileName": "simpsons4pe.7z",
@@ -722,7 +758,7 @@
       "soundtrack": null,
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/simpsons4pe.7z"
      },
-    {
+     {
       "title": "Teenage Mutant Ninja Turtles",
       "system": "fbneo",
       "fileName": "tmht.7z",
@@ -758,7 +794,7 @@
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/xmenarcade.m3u",
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/xmen6p.7z"
      },
-    {  
+     {  
       "title": "X-Men Children Of The Atom",
       "system": "fbneo",
       "fileName": "xmcota.7z",
@@ -770,7 +806,7 @@
       "soundtrack": null,
       "url": "https://archive.org/download/svcpcb.7z/Vintage%20Arcade/xmcota.7z"
      },
-    {     
+     {     
       "title": "X-Men VS. Street Fighter",
       "system": "fbneo",
       "fileName": "xmvsf.7z",
