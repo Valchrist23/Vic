@@ -34,7 +34,7 @@
       "logo": "https://images.launchbox-app.com//0229c1e8-26f3-4926-9658-07d37d82b486.png",
       "gameplay": "https://www.youtube.com/watch?v=ORhz1Ql9Vl8",
       "soundtrack": null,
-      "url": "https://archive.org/download/SEGACD_CHD_PLUS/Flashback%20-%20The%20Quest%20For%20Identity%20%28U%29.chd"
+      "url": "https://archive.org/download/popmailusa/fbackscdusa.chd"
     },  
     {  
       "title": "Popful Mail",
@@ -46,7 +46,7 @@
       "logo": "https://gamesdb-images.launchbox-app.com/r2_e9597617-d408-43ad-9851-1959af62f760.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/popful-mail-magical-fantasy-adventure-jp-us-1994-adventure-metroidvania-bin-chd-iso-mega-cd/Popful%20Mail%20-%20Magical%20Fantasy%20Adventure%20%28US%29%20%281994%29%20%28Adventure%2CMetroidvania%29%20%28CHD%29%20%28Sega%20CD%29.zip/Popful%20Mail%20-%20Magical%20Fantasy%20Adventure%20%28US%29%20%281994%29%20%28Adventure%2CMetroidvania%29%20%28CHD%29%20%28Sega%20CD%29%2FPopful%20Mail%20-%20Magical%20Fantasy%20Adventure%20%28US%29%20%281994%29%20%28Adventure%2CMetroidvania%29%20%28CHD%29%20%28Sega%20CD%29.chd"
+      "url": "https://archive.org/download/popmailusa/popmailusa.chd"
     },
     {
       "title": "Snatcher",  
@@ -58,7 +58,7 @@
       "logo": "https://images.launchbox-app.com//554a354b-05ff-4ac2-9460-6df1030fa9ec.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/samurai-shodown-vi-usa/Snatcher%20%28USA%29.chd"
+      "url": null
      },
     {
       "title": "Snatcher",
@@ -70,7 +70,7 @@
       "logo": "https://images.launchbox-app.com//554a354b-05ff-4ac2-9460-6df1030fa9ec.png",
       "gameplay": "https://www.youtube.com/watch?v=ORhz1Ql9Vl8",
       "soundtrack": null,
-      "url": "https://archive.org/download/chd_segacd/CHD-SegaCD-NTSC/Snatcher%20%28USA%29.chd"
+      "url": "https://archive.org/download/popmailusa/snatchusa.chd"
      } 
 ]
 }
