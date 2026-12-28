@@ -203,7 +203,19 @@
       "gameplay": null,
       "soundtrack": null,
       "url": "https://archive.org/download/snesromsetcompleate/Dragon%20View%20%28U%29%20%5B%21%5D.zip"
-    },     
+    },  
+    {         
+      "title": "F-Zero",
+      "system": "snes",
+      "fileName": "F-Zero (U).zip",
+      "cover": "https://images.launchbox-app.com//60bdcf0b-0d4d-40fb-ba46-c24c0a025506.png",
+      "disc": "https://images.launchbox-app.com//029ba34b-d0c8-4eed-9a4a-ecc0f14de489.png",
+      "manual": "https://archive.org/download/snes-manual-archive/Final%20Fantasy%20III%20%28USA%29%20%28Rev%201%29.pdf",
+      "logo": "https://images.launchbox-app.com//bd19ea8c-348e-4887-8383-7c4227948e72.png",
+      "gameplay": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/finalfantasyvi.m3u",
+      "url": "https://archive.org/download/snesromsetcompleate/F-ZERO%20%28U%29%20%5B%21%5D.zip"
+    },
     {         
       "title": "Final Fantasy III",
       "system": "snes",
@@ -215,7 +227,31 @@
       "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/finalfantasyvi.m3u",
       "url": "https://archive.org/download/snesromsetcompleate/Final%20Fantasy%20III%20%28U%29%20%28V1.1%29%20%5B%21%5D.zip"
-    },
+    }, 
+    {         
+      "title": "Final Fight 2",
+      "system": "snes",
+      "fileName": "Final Fight 2.zip",
+      "cover": "https://images.launchbox-app.com//02a60075-e80e-4734-820f-7ceb972f88a0.png",
+      "disc": "https://images.launchbox-app.com//c298e627-6725-42a7-8c95-34eb7cf216b7.png",
+      "manual": null,
+      "logo": "https://gamesdb-images.launchbox-app.com/r2_416e4ecc-2e52-4125-b5f7-86a3afd45af7.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/snesromsetcompleate/Final%20Fight%202%20%28U%29.zip"
+    }, 
+    {         
+      "title": "Final Fight 3",
+      "system": "snes",
+      "fileName": "Final Fight 3.zip",
+      "cover": "https://images.launchbox-app.com//7d7ce070-b8fd-40de-ba40-a502f258e5d6.png",
+      "disc": "https://images.launchbox-app.com//e2c92b87-54b0-4909-8faa-c19a650dafc3.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//f3fa8cf8-6b0a-4149-b208-79bcbc564720.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/snesromsetcompleate/Final%20Fight%203%20%28U%29.zip"
+    }, 
     {         
       "title": "Hagane The Final Conflict",
       "system": "snes",
@@ -324,7 +360,19 @@
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/streetfighter2snes.m3u",
       "url": "https://archive.org/download/snesromsetcompleate/Street%20Fighter%20II%20-%20The%20World%20Warrior%20%28U%29%20%5B%21%5D.zip"
     },
-    { 
+    {
+      "title": "Street Fighter II - Turbo Hyper Fighting",
+      "system": "snes",
+      "fileName": "Street Fighter II - Turbo Hyper Fighting (U) [!].zip",
+      "cover": "https://images.launchbox-app.com//567014b5-a4f6-4b97-8b61-49f340150a51.png",
+      "disc": "https://images.launchbox-app.com//54c1c883-90a3-458f-91af-2d2626d3f09a.png",
+      "manual": "https://archive.org/download/snes-manual-archive/Street%20Fighter%20II%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//d2b94cfb-aeea-472c-8d11-ab77bac06969.png",
+      "gameplay": "https://www.youtube.com/watch?v=SjbA9VE-Y44",
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/streetfighter2snes.m3u",
+      "url": "https://archive.org/download/snesromsetcompleate/Street%20Fighter%20II%20Turbo%20-%20Hyper%20Fighting%20%28U%29%20%5B%21%5D.zip"
+    },
+    {
       "title": "The Legend Of Zelda A Link To The Past",
       "system": "snes",
       "fileName": "Legend of Zelda, The - A Link to the Past (U) [!].zip",
