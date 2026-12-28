@@ -97,6 +97,18 @@
       "url": ""   
     }, 
     {   
+      "title": "Horizon Chace Turbo", 
+      "system": "psvita",
+      "fileName": "Guacamelee.zip",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_db78d067-7d4e-4cac-a064-a448fcdcf798.png",
+      "disc": "https://images.launchbox-app.com//25102caf-bda3-43b0-9e21-6a6a5e8cb967.jpg",
+      "manual": null,
+      "logo": "https://gamesdb-images.launchbox-app.com/r2_2dcfd4cf-711c-47c3-84ef-19379730c8c5.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/caballpala/horizchatur.zip"   
+    }, 
+    {   
       "title": "Shovel Knight", 
       "system": "psvita",
       "fileName": "Shovel Knight.zip",
@@ -133,16 +145,16 @@
       "url": ""
     }, 
     {   
-      "title": "Guacamelee",
+      "title": "UnMetal",
       "system": "psvita",
-      "fileName": "Guacamelee.zip",
-      "cover": "https://images.launchbox-app.com//615090ca-c518-4c9f-a2b1-97424db5afd8.png",
-      "disc": "https://images.launchbox-app.com//90f0aedf-ff77-4d24-92c0-2441d343e50e.png",
+      "fileName": "UnMetal.zip",
+      "cover": "https://images.launchbox-app.com//268d895b-2294-433d-8806-8507d3d1ee33.png",
+      "disc": "https://images.launchbox-app.com//d65e4b9c-c50e-4c4a-aa7e-9f63197559e7.png",
       "manual": null,
-      "logo": "https://images.launchbox-app.com//431806ec-f57f-4249-9083-01767ff3bd3f.png",
+      "logo": "https://images.launchbox-app.com//7a55f3f5-f59d-4d16-a921-04360f1f0fce.png",
       "gameplay": null,
       "soundtrack": null,
-      "url": "https://archive.org/download/caballpala/wakamole.zip"
+      "url": "https://archive.org/download/caballpala/UnMetal%20%28Asia%29.zip"
     }, 
     {   
       "title": "Zelda Navis Quest",
