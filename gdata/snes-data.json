@@ -106,7 +106,7 @@
       "logo": "https://images.launchbox-app.com//7634be74-4ddd-4f90-af6d-88c0c71e436b.png",
       "gameplay": "https://www.youtube.com/watch?v=WjzP6u6ayjc",
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/battletoadsinbattlemaniacs.m3u",
-      "url": "null"
+      "url": null
     },
     {
       "title": "Castlevania Dracula X",
@@ -164,7 +164,7 @@
       "disc": "https://images.launchbox-app.com/a96b3c3e-20aa-4ef1-8452-52eb4865a6f2.png",
       "manual": "https://archive.org/download/snes-manual-archive/Chrono%20Trigger%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com/9d028e25-de29-476e-bd74-781c15b96ef9.png",
-      "gameplay": "null",
+      "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/chronotrigger.m3u",
       "url": "https://archive.org/download/snesromsetcompleate/Chrono%20Trigger%20%28U%29%20%5B%21%5D.zip"
     },
@@ -284,7 +284,7 @@
       "disc": "https://images.launchbox-app.com//0eff5fe5-c943-46c1-a218-10705bbcab57.png",
       "manual": "https://archive.org/download/snes-manual-archive/Mega%20Man%20X%20%28USA%29%20%28Rev%201%29.pdf",
       "logo": "https://gamesdb-images.launchbox.gg/r2_e5c682ea-a0bd-4c93-b923-2e70fcdeb77b.png",
-      "gameplay": "https://www.youtube.com/watch?v=wNdHQ_29mAs",
+      "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/megamanx.m3u",
       "url": "https://archive.org/download/snesromsetcompleate/Mega%20Man%20X%20%28U%29%20%28V1.1%29%20%5B%21%5D.zip"
     },
@@ -416,7 +416,7 @@
       "disc": "https://images.launchbox-app.com//7de8570b-5750-4917-bc37-5df77e28cb97.png",
       "manual": "https://archive.org/download/snes-manual-archive/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com//357d463b-8d65-4fdd-9a4e-7fdcc408de8c.png",
-      "gameplay": "https://www.youtube.com/watch?v=CkcuYDuqQKc",
+      "gameplay": null,
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/thelegendofzeldaalinktotepast.m3u",
       "url": "https://archive.org/download/snesromsetcompleate/Legend%20of%20Zelda%2C%20The%20-%20A%20Link%20to%20the%20Past%20%28U%29%20%5B%21%5D.zip"
      },  
