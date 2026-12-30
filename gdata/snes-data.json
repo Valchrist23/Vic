@@ -373,6 +373,41 @@
       "url": "https://archive.org/download/snesromsetcompleate/Street%20Fighter%20II%20Turbo%20-%20Hyper%20Fighting%20%28U%29%20%5B%21%5D.zip"
     },
     {
+      "title": "Super Star Wars",
+      "system": "snes",
+      "fileName": "Super Star Wars (U) [!].zip",
+      "cover": "https://images.launchbox-app.com//f25ac885-a323-42f8-bd68-bb0fedd692eb.png",
+      "disc": "https://images.launchbox-app.com//572c3341-1de1-40f1-9b27-5f467409fbbd.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//d6187c62-fe05-40ea-a290-6eab62263fc9.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/snesromsetcompleate/Super%20Star%20Wars%20%28U%29%20%28V1.1%29%20%5B%21%5D.zip"
+    {
+      "title": "Super Star Wars Empire Strikes Back",
+      "system": "snes",
+      "fileName": "Super Star Wars Empire Strikes Back (U) [!].zip",
+      "cover": "https://images.launchbox-app.com//446867d9-4956-495c-8f02-86888bcfb5fe.png",
+      "disc": "https://images.launchbox-app.com//77c20ca5-1995-4ab0-b4dc-2c725ff29e31.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//57fb59ac-3d0c-42d5-88c2-96c20d7b9eb5.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/snesromsetcompleate/Super%20Star%20Wars%20-%20The%20Empire%20Strikes%20Back%20%28U%29%20%28V1.1%29%20%5B%21%5D.zip"
+    },
+    {
+      "title": "Super Star Wars Return Of The Jedi",
+      "system": "snes",
+      "fileName": "Super Star Wars Return Of The Jedi (U) [!].zip",
+      "cover": "https://images.launchbox-app.com//79d32fc6-a062-41a9-862a-e4ce2f1c50a2.png",
+      "disc": "https://images.launchbox-app.com//601e4d74-a1da-42d7-8cfa-3cb4028e0b59.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//86b59e10-1101-47ff-8821-4e78f1794dff.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/snesromsetcompleate/Super%20Star%20Wars%20-%20Return%20of%20the%20Jedi%20%28U%29%20%28V1.1%29%20%5B%21%5D.zip"
+    },
+    {  
       "title": "The Legend Of Zelda A Link To The Past",
       "system": "snes",
       "fileName": "Legend of Zelda, The - A Link to the Past (U) [!].zip",
