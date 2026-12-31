@@ -324,7 +324,19 @@
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/metalgearsolidost.m3u",
       "url": "https://archive.org/download/psx-chd-roms-m/Metal%20Gear%20Solid%20-%20VR%20Missions%20%28USA%29.chd"
     },
-    {
+    {   
+      "title": "Panzer Bandit",
+      "system": "ps1",
+      "fileName": "Panzer Bandit.chd",
+      "cover": "https://gamesdb-images.launchbox-app.com/r2_b547c27f-d706-42c1-bfa1-5e28cf1c2682.png",
+      "disc": "https://images.launchbox-app.com//6bd541b1-08c5-4e1c-9ab2-dd49d7aa4033.png",
+      "manual": "https://archive.org/download/SonyPlaystationManuals/Panzer%20General%20%28USA%29.pdf",
+      "logo": "https://images.launchbox-app.com//40e0cf4b-bc0b-4d05-8567-f2c50a723a41.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/ps1-rip-chd-ck/Panzer%20Bandit.chd"
+    },
+    {   
       "title": "Parasite Eve",
       "system": "ps1",
       "fileName": "Parasite Eve (USA).pbp",
