@@ -561,7 +561,7 @@
       "manual": "https://archive.org/download/NESManuals/Metal%20Gear%20%28USA%29%20-%20Maps.pdf",
       "logo": "https://images.launchbox-app.com//f936cb55-21e1-4fac-8a26-f778433869e0.png",
       "gameplay": "https://www.youtube.com/watch?v=kO2w9Ci0khI",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/refs/heads/main/gamesoundtracks/metalgearnes.m3u",
+      "soundtrack": null,
       "url": "https://archive.org/download/action-52-usa-rev-a-unl_202306/Metal%20Gear%20%28USA%29.zip/Metal%20Gear%20%28USA%29.nes"
     },
     {
@@ -573,7 +573,7 @@
       "manual": "https://archive.org/download/NESManuals/Snake%27s%20Revenge%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com//ad48e28e-6c30-4ffd-8bc4-21f75f4061ef.png",
       "gameplay": "https://www.youtube.com/watch?v=fnzlqA1sVXs",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/snakesrevenge.m3u",
+      "soundtrack": null,
       "url": "https://archive.org/download/famicomnes-games/Snakes.Revenge.zip"
     },
     {
@@ -741,7 +741,7 @@
       "manual": "https://archive.org/download/NESManuals/Rocketeer%2C%20The%20%28USA%29.pdf",
       "logo": "https://images.launchbox-app.com//805f71ac-b06a-4316-9383-1a2b1e2838ab.png",
       "gameplay": "https://www.youtube.com/watch?v=38xyigaHSmw",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/nesrobocop.m3u",
+      "soundtrack": null,
       "url": "https://archive.org/download/bstain-cot-m/RCop3Redone%20%28v1.0%29.zip"
     },
     {  
