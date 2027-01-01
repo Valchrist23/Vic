@@ -57,7 +57,7 @@
       "manual": "https://archive.org/download/manual-game-boy-advance-golden-sun-en-de-fr-es-it/Manual_GameBoyAdvance_FZeroMaximumVelocity_EN_DE_FR_ES_IT.pdf",
       "logo": "https://images.launchbox-app.com//884f3c43-bd41-49f9-a202-f2b9d5db4d17.png",
       "gameplay": null,
-      "soundtrack": null,
+      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/gbafinalfightone.m3u",
       "url": "https://archive.org/download/GameBoyAdvanceTOSEC/Final%20Fight%20One%20%28USA%29.zip"
      },
      {
