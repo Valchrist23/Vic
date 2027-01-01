@@ -1,96 +1,143 @@
 
 #EXTM3U
-#EXTINF:-1,Shovel Knight - Armorer
+
+#EXTINF:-1 tvg-id="null" tvg-name="Antartica" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Shovel Knight - Armorer
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_armorer_multi.mp3
-#EXTINF:-1,Black Knight First Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Black Knight First Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Black Knight First Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_blackknight_first.mp3
-#EXTINF:-1,Black Knight Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Black Knight Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Black Knight Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_blackknight_main.mp3
-#EXTINF:-1,Champions Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Champions Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Champions Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_champions.mp3
-#EXTINF:-1,Director Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Director Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Director Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_director.mp3
-#EXTINF:-1,Enchantress First Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Enchantress First Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Enchantress First Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_enchantress_first.mp3
-#EXTINF:-1,King Knight Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="King Knight Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",King Knight Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_kingknight.mp3
-#EXTINF:-1,Mole Knight Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Mole Knight Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Mole Knight Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_mole.mp3
-#EXTINF:-1,Plague Knight Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Plague Knight Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Plague Knight Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_plague.mp3
-#EXTINF:-1,Polar Knight Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Polar Knight Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Polar Knight Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_polar.mp3
-#EXTINF:-1,Propeller Knight Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Propeller Knight Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Propeller Knight Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_propeller.mp3
-#EXTINF:-1,Spectre Knight Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Spectre Knight Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Spectre Knight Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_spectre.mp3
-#EXTINF:-1,Tinker Knight Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Tinker Knight Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Tinker Knight Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_tinker.mp3
-#EXTINF:-1,Tinkerbot Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Tinkerbot Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Tinkerbot Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_tinkerbot.mp3
-#EXTINF:-1,Treasure Battle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Treasure Battle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Treasure Battle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_boss_treasure.mp3
-#EXTINF:-1,Campfire
+
+#EXTINF:-1 tvg-id="null" tvg-name="Campfire" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Campfire
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_campfire.mp3
-#EXTINF:-1,Credits
+
+#EXTINF:-1 tvg-id="null" tvg-name="Credits" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Credits
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_credits.mp3
-#EXTINF:-1,Enchantress Final Form
+
+#EXTINF:-1 tvg-id="null" tvg-name="Enchantress Final Form" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Enchantress Final Form
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_enchantress_finalform.mp3
-#EXTINF:-1,Ending
+
+#EXTINF:-1 tvg-id="null" tvg-name="Ending" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Ending
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_ending.mp3
-#EXTINF:-1,Hall of Champions
+
+#EXTINF:-1 tvg-id="null" tvg-name="Hall of Champions" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Hall of Champions
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_hall_of_champions.mp3
-#EXTINF:-1,Level Select
+
+#EXTINF:-1 tvg-id="null" tvg-name="Level Select" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Level Select
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_levelselect.mp3
-#EXTINF:-1,Final Level Select
+
+#EXTINF:-1 tvg-id="null" tvg-name="Final Level Select" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Final Level Select
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_levelselect_final.mp3
-#EXTINF:-1,Alchemy Lab
+
+#EXTINF:-1 tvg-id="null" tvg-name="Alchemy Lab" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Alchemy Lab
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_level_alchemylab.mp3
-#EXTINF:-1,Clockwork Tower
+
+#EXTINF:-1 tvg-id="null" tvg-name="Clockwork Tower" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Clockwork Tower
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_level_clockworktower.mp3
-#EXTINF:-1,Death Village
+
+#EXTINF:-1 tvg-id="null" tvg-name="Death Village" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Death Village
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_level_deathvillage.mp3
-#EXTINF:-1,Flying Machine
+
+#EXTINF:-1 tvg-id="null" tvg-name="Flying Machine" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Flying Machine
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_level_flyingmachine.mp3
-#EXTINF:-1,Iron Whale
+
+#EXTINF:-1 tvg-id="null" tvg-name="Iron Whale" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Iron Whale
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_level_ironwhale.mp3
-#EXTINF:-1,Lost City
+
+#EXTINF:-1 tvg-id="null" tvg-name="Lost City" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Lost City
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_level_lostcity.mp3
-#EXTINF:-1,Plains of Passage
+
+#EXTINF:-1 tvg-id="null" tvg-name="Plains of Passage" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Plains of Passage
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_level_plainsofpassage.mp3
-#EXTINF:-1,Pridemoor
+
+#EXTINF:-1 tvg-id="null" tvg-name="Pridemoor" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Pridemoor
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_level_pridemoor.mp3
-#EXTINF:-1,Stranded Ship
+
+#EXTINF:-1 tvg-id="null" tvg-name="Stranded Ship" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Stranded Ship
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_level_strandedship.mp3
-#EXTINF:-1,Tower 1
+
+#EXTINF:-1 tvg-id="null" tvg-name="Tower 1" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Tower 1
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_level_tower_1.mp3
-#EXTINF:-1,Tower 3
+
+#EXTINF:-1 tvg-id="null" tvg-name="Tower 3" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Tower 3
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_level_tower_3.mp3
-#EXTINF:-1,Menu
+
+#EXTINF:-1 tvg-id="null" tvg-name="Menu" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Menu
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_menu.mp3
-#EXTINF:-1,Minigame
+
+#EXTINF:-1 tvg-id="null" tvg-name="Minigame" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Minigame
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_minigame.mp3
-#EXTINF:-1,Mona Minigame
+
+#EXTINF:-1 tvg-id="null" tvg-name="Mona Minigame" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Mona Minigame
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_mona_minigame.mp3
-#EXTINF:-1,Shield Knight Requiem
+
+#EXTINF:-1 tvg-id="null" tvg-name="Shield Knight Requiem" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Shield Knight Requiem
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_shieldknight_requiem.mp3
-#EXTINF:-1,Arena Main
+
+#EXTINF:-1 tvg-id="null" tvg-name="Arena Main" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Arena Main
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_sp_arena_main.mp3
-#EXTINF:-1,Arena Round 1
+
+#EXTINF:-1 tvg-id="null" tvg-name="Arena Round 1" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Arena Round 1
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_sp_arena_R1.mp3
-#EXTINF:-1,Arena Round 2
+
+#EXTINF:-1 tvg-id="null" tvg-name="Arena Round 2" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Arena Round 2
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_sp_arena_R2.mp3
-#EXTINF:-1,Arena Round 3
+
+#EXTINF:-1 tvg-id="null" tvg-name="Arena Round 3" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Arena Round 3
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_sp_arena_R3.mp3
-#EXTINF:-1,Storybook
+
+#EXTINF:-1 tvg-id="null" tvg-name="Storybook" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Storybook
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_storybook.mp3
-#EXTINF:-1,Title Theme
+
+#EXTINF:-1 tvg-id="null" tvg-name="Title Theme" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Title Theme
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_title.mp3
-#EXTINF:-1,Tower 4 Sequential
+
+#EXTINF:-1 tvg-id="null" tvg-name="Tower 4 Sequential" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Tower 4 Sequential
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_tower4_sequential.mp3
-#EXTINF:-1,Troupple Dance
+
+#EXTINF:-1 tvg-id="null" tvg-name="Troupple Dance" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Troupple Dance
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_troupple_dance.mp3
-#EXTINF:-1,Troupple Party Rap
+
+#EXTINF:-1 tvg-id="null" tvg-name="Troupple Party Rap" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Troupple Party Rap
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_troupple_partyrap.mp3
-#EXTINF:-1,Victory Jingle
+
+#EXTINF:-1 tvg-id="null" tvg-name="Victory Jingle" tvg-logo="https://gamesdb-images.launchbox-app.com/r2_4e1c36a7-0553-41b3-b727-8a836891808d.png" group-title="music" type="album",Victory Jingle
 https://fi.zophar.net/soundfiles/nintendo-3ds-3sf/shovel-knight/m_victory_jingle.mp3
