@@ -20,6 +20,14 @@ gamecube/gc-pal-10.bin|https://raw.githubusercontent.com/Abdess/retroarch_system
 gamecube/gc-pal-11.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20GameCube/gc-pal-11.bin
 gamecube/gc-pal-12.bin|https://raw.githubusercontent.com/Abdess/retroarch_system/libretro/Nintendo%20-%20GameCube/gc-pal-12.bin
 
+gamecube/dolphin-emu/Sys/codehandler.bin|https://github.com/dolphin-emu/dolphin/raw/refs/heads/master/Data/Sys/codehandler.bin
+gamecube/dolphin-emu/Sys/GC/USA/IPL.bin|https://github.com/Abdess/retrobios/blob/main/bios/Nintendo/GameCube/GC/USA/IPL.bin
+gamecube/dolphin-emu/Sys/GC/JAP/IPL.bin|https://github.com/Abdess/retrobios/blob/main/bios/Nintendo/GameCube/GC/JAP/IPL.bin
+gamecube/dolphin-emu/Sys/GC/EUR/IPL.bin|https://github.com/Abdess/retrobios/blob/main/bios/Nintendo/GameCube/GC/EUR/IPL.bin
+
+
+
+
 nds/firmware.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Nintendo/Nintendo%20DS/firmware.bin
 nds/dsi_firmware.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Nintendo/Nintendo%20DSi/dsi_firmware.bin
 nds/NDS_Bios7.bin|https://github.com/Abdess/retrobios/raw/refs/heads/main/bios/Nintendo/Nintendo%20DS/NDS_Bios7.bin
