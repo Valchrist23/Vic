@@ -253,16 +253,28 @@
       "url": "https://archive.org/download/firmware_20261222/Castlevania%20III%20-%20All%20Heroes%20in%20Party%20-%20Together%20-%20English%20Pack.nes"
     }, 
     {
-      "title": "Castlevania Symphony Of The Night", 
+      "title": "Chip 'n Dale Rescue Rangers", 
       "system": "nes",
-      "fileName": "Castlevania Symphony Of The Night.zip",
-      "cover": "https://images.launchbox-app.com//ec74e7ad-8e49-43fb-9970-7a6cbb76e065.png",
-      "disc": "https://images.launchbox-app.com//8879fd11-a50a-407a-894c-fbc899c9d15f.png",
-      "manual": "https://archive.org/download/NESManuals/Castlevania%20III%20-%20Dracula%27s%20Curse%20%28USA%29.pdf",
-      "logo": "https://images.launchbox-app.com//f5028069-0e6d-43dd-8157-ca039a21717c.png",
-      "gameplay": "https://www.youtube.com/watch?v=G3ShxdTJ0Gw",
-      "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/castlevania3draculascurse.m3u",
-      "url": "https://archive.org/download/castlevania-symphony-of-the-night-nes-port-v-0.836-enhanced/Castlevania%20-%20Symphony%20of%20the%20Night%20%28NES%20Port%20v0.836%29%20%28Enhanced%29.zip"
+      "fileName": "Chip 'n Dale Rescue Rangers.zip",
+      "cover": "https://images.launchbox-app.com//7bae624a-5c07-4167-a419-21444ea40a84.png",
+      "disc": "https://images.launchbox-app.com//05d5c49f-1932-43ff-92c4-4bd04c784da5.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//0019147f-4697-4daf-94de-763a85d9a15a.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/ultimate-rom-collection/Nintendo%20-%20NES.zip/Chip%20%27n%20Dale%20-%20Rescue%20Rangers%20%28USA%29.zip"
+    }, 
+    {
+      "title": "Chip 'n Dale Rescue Rangers 2", 
+      "system": "nes",
+      "fileName": "Chip 'n Dale Rescue Rangers 2.zip",
+      "cover": "https://images.launchbox-app.com//86edd2da-aabb-42c6-8f73-2dce42908cbe.png",
+      "disc": "https://images.launchbox-app.com//6abfcf37-10b2-4016-bf3e-ce811a010c15.png",
+      "manual": null,
+      "logo": "https://images.launchbox-app.com//ae51d356-a724-4ad0-82ca-5bcf83515988.png",
+      "gameplay": null,
+      "soundtrack": null,
+      "url": "https://archive.org/download/ultimate-rom-collection/Nintendo%20-%20NES.zip/Chip%20%27n%20Dale%20-%20Rescue%20Rangers%202%20%28USA%29.zip"
     }, 
     {  
       "title": "Contra",
@@ -742,7 +754,7 @@
       "logo": "https://images.launchbox-app.com//805f71ac-b06a-4316-9383-1a2b1e2838ab.png",
       "gameplay": "https://www.youtube.com/watch?v=38xyigaHSmw",
       "soundtrack": null,
-      "url": "https://archive.org/download/bstain-cot-m/RCop3Redone%20%28v1.0%29.zip"
+      "url": "https://dl.dropbox.com/scl/fi/2sv80dqvet1fc006qnxon/RoboCop-3-Redone-v1.0.zip?rlkey=jk4hwqeu26f18up75hd8vy1ob&st=1qs935eq&dl=0"
     },
     {  
       "title": "Shadowgate",
@@ -754,7 +766,7 @@
       "logo": "https://images.launchbox-app.com//aa876f8c-aae2-4113-948f-ff4b45ae3d02.png",
       "gameplay": "https://www.youtube.com/watch?v=KiKA6vIrsHU",
       "soundtrack": "https://raw.githubusercontent.com/Valchrist23/Vic/master/gamesoundtracks/nesshadowgate.m3u",
-      "url": "https://archive.org/download/famicomnes-games/shadowgate_%28french%29.zip"
+      "url": "https://archive.org/download/ultimate-rom-collection/Nintendo%20-%20NES.zip/Shadowgate%20%28USA%29.zip"
     },
     {  
       "title": "Shadow of the Ninja",
@@ -766,7 +778,7 @@
       "logo": "https://images.launchbox-app.com//4937a63e-e04a-485c-bd5a-dc30919e19ee.png",
       "gameplay": "https://www.youtube.com/watch?v=KiKA6vIrsHU",
       "soundtrack": null,
-      "url": "https://archive.org/download/star-wars-the-empire-strikes-back-usa/Shadow%20of%20the%20Ninja%20%28USA%29.zip"
+      "url": "https://archive.org/download/ultimate-rom-collection/Nintendo%20-%20NES.zip/Shadow%20of%20the%20Ninja%20%28USA%29.zip"
     },
      {     
       "title": "Silver Surfer",
